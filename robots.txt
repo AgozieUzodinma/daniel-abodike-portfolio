@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daniel-abodike.vercel.app/sitemap-index.xml

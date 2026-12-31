@@ -1,0 +1,1194 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI E-commerce Shopping Assistant | Case Study | Daniel Abodike</title><meta name="description" content="Case study of an AI e-commerce shopping assistant built with n8n, the Telegram Bot API and Google Sheets that matches customer requests to a product catalogue."><link rel="canonical" href="https://daniel-abodike.vercel.app/projects/ecommerce-shopping-assistant/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0B0D10"><meta property="og:type" content="website"><meta property="og:title" content="AI E-commerce Shopping Assistant | Case Study | Daniel Abodike"><meta property="og:description" content="Case study of an AI e-commerce shopping assistant built with n8n, the Telegram Bot API and Google Sheets that matches customer requests to a product catalogue."><meta property="og:url" content="https://daniel-abodike.vercel.app/projects/ecommerce-shopping-assistant/"><meta property="og:image" content="https://daniel-abodike.vercel.app/og-image.png"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Daniel Abodike","jobTitle":"AI Automation Engineer","email":"mailto:dondriven@gmail.com","url":"https://daniel-abodike.vercel.app/","sameAs":["https://linkedin.com/in/daniel-abodike","https://github.com/Bukbo"]}</script><script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body id="top"><a class="skip" href="#main">Skip to content</a><header class="topbar" data-topbar><div class="wrap topbar-in"><a class="wordmark" href="index.html#top" aria-label="Daniel Abodike, home"><span class="wm-dot" aria-hidden="true"></span>daniel abodike</a><nav id="main-nav" aria-label="Main"><ul><li><a href="projects.html">Projects</a></li><li><a href="about.html">About</a></li></ul></nav><a class="btn btn-light btn-sm talk" href="contact.html">Let's Talk <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu><span class="sr">Menu</span><i></i><i></i></button></div><nav class="mobile-nav" id="mobile-nav" aria-label="Main" hidden data-mobile-nav><ul><li><a href="projects.html">Projects</a></li><li><a href="about.html">About</a></li></ul><a class="btn btn-light" href="contact.html">Let's Talk <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a></nav></header><main id="main" tabindex="-1"><article class="case"><header class="case-hero"><div class="hero-bg case-bg" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div><div class="grain"></div></div><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="projects.html"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg>
+</span> All projects</a></nav><div class="case-meta"><span class="mono">Case study 02</span><span class="status status-prototype"><i aria-hidden="true"></i><span class="sr">Status: </span>Prototype · workflow development</span></div><h1>AI E-commerce Shopping Assistant</h1><p class="case-cat">AI Agents and E-commerce Automation</p><p class="case-sum">A Telegram shopping assistant that understands what a customer wants, from category and colour to size and budget, and finds matching products in a Google Sheets catalogue.</p><ul class="chips chips-lg" aria-label="Technology"><li><span class="icon "><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></span>n8n</li><li><span class="icon "><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>Telegram Bot API</li><li><span class="icon "><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></svg></span>Google Sheets</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg>
+</span>AI Agents</li><li><span class="icon "><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12.043 23.968c.479-.004.953-.029 1.426-.094a11.805 11.805 0 003.146-.863 12.404 12.404 0 003.793-2.542 11.977 11.977 0 002.44-3.427 11.794 11.794 0 001.02-3.476c.149-1.16.135-2.346-.045-3.499a11.96 11.96 0 00-.793-2.788 11.197 11.197 0 00-.854-1.617c-1.168-1.837-2.861-3.314-4.81-4.3a12.835 12.835 0 00-2.172-.87h-.005c.119.063.24.132.345.201.12.074.239.146.351.225a8.93 8.93 0 011.559 1.33c1.063 1.145 1.797 2.548 2.218 4.041.284.982.434 1.998.495 3.017.044.743.044 1.491-.047 2.229-.149 1.27-.554 2.51-1.228 3.596a7.475 7.475 0 01-1.903 2.084c-1.244.928-2.877 1.482-4.436 1.114a3.916 3.916 0 01-.748-.258 4.692 4.692 0 01-.779-.45 6.08 6.08 0 01-1.244-1.105 6.507 6.507 0 01-1.049-1.747 7.366 7.366 0 01-.494-2.54c-.03-1.273.225-2.553.854-3.67a6.43 6.43 0 011.663-1.918c.225-.178.464-.333.704-.479l.016-.007a5.121 5.121 0 00-1.441-.12 4.963 4.963 0 00-1.228.24c-.359.12-.704.27-1.019.45a6.146 6.146 0 00-.733.494c-.211.18-.42.36-.615.555-1.123 1.153-1.768 2.682-2.022 4.256-.15.973-.15 1.96-.091 2.95.105 1.395.391 2.787.945 4.062a8.518 8.518 0 001.348 2.173 8.14 8.14 0 003.132 2.23 7.934 7.934 0 002.113.54c.074.015.149.015.209.015zm-2.934-.398a4.102 4.102 0 01-.45-.228 8.5 8.5 0 01-2.038-1.534c-1.094-1.137-1.827-2.566-2.247-4.08a15.184 15.184 0 01-.495-3.172 12.14 12.14 0 01.046-2.082c.135-1.257.495-2.501 1.124-3.58a6.889 6.889 0 011.783-2.053 6.23 6.23 0 011.633-.9 5.363 5.363 0 013.522-.045c.029 0 .029 0 .045.03.015.015.045.015.06.03.045.016.104.045.165.074.239.12.479.271.704.42a6.294 6.294 0 012.097 2.502c.42.914.615 1.934.631 2.938.014 1.079-.18 2.157-.645 3.146a6.42 6.42 0 01-2.638 2.832c.09.03.18.045.271.075.225.044.449.074.688.074 1.468.045 2.892-.66 3.94-1.647.195-.18.375-.375.54-.585.225-.27.435-.54.614-.823.239-.375.435-.75.614-1.154a8.112 8.112 0 00.509-1.664c.196-1.004.211-2.022.149-3.026-.135-2.022-.673-4.045-1.842-5.724a9.054 9.054 0 00-.555-.719 9.868 9.868 0 00-1.063-1.034 8.477 8.477 0 00-1.363-.915 9.927 9.927 0 00-1.692-.598l-.3-.06c-.209-.03-.42-.044-.634-.06a8.453 8.453 0 00-1.015.016c-.704.045-1.412.16-2.112.337C5.799 1.227 2.863 3.566 1.3 6.67A11.834 11.834 0 00.238 9.801a11.81 11.81 0 00-.104 3.775c.12 1.02.374 2.023.778 2.977.227.57.511 1.124.825 1.648 1.094 1.783 2.683 3.236 4.51 4.24.688.39 1.408.69 2.157.944.226.074.45.15.689.21z"/></svg></span>JSON</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 6a9 9 0 0 0-9 9V3" />
+  <circle cx="18" cy="6" r="3" />
+  <circle cx="6" cy="18" r="3" />
+</svg>
+</span>Conditional Workflow Logic</li></ul></div></header><div class="wrap case-layout"><aside class="toc" aria-label="On this page"><p class="mono">On this page</p><ol><li><a href="#walkthrough" data-toc="walkthrough"><span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="12"
+  height="12"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span></span>Video Walkthrough</a></li><li><a href="#overview" data-toc="overview"><span>01</span>Project Overview</a></li><li><a href="#context" data-toc="context"><span>02</span>Business Context</a></li><li><a href="#problem" data-toc="problem"><span>03</span>Problem Statement</a></li><li><a href="#why" data-toc="why"><span>04</span>Why the Problem Matters</a></li><li><a href="#objectives" data-toc="objectives"><span>05</span>Project Objectives</a></li><li><a href="#approach" data-toc="approach"><span>06</span>Proposed Automation Approach</a></li><li><a href="#process" data-toc="process"><span>07</span>Process and Implementation</a></li><li><a href="#architecture" data-toc="architecture"><span>08</span>Workflow Architecture Diagram</a></li><li><a href="#steps" data-toc="steps"><span>09</span>Step-by-Step Workflow</a></li><li><a href="#roles" data-toc="roles"><span>10</span>Role of Each Technology</a></li><li><a href="#solution" data-toc="solution"><span>11</span>Solution and Operational Value</a></li><li><a href="#evidence" data-toc="evidence"><span>12</span>Screenshots and Demonstrations</a></li><li><a href="#challenges" data-toc="challenges"><span>13</span>Technical Challenges and Limitations</a></li><li><a href="#status" data-toc="status"><span>14</span>Current Project Status</a></li><li><a href="#improvements" data-toc="improvements"><span>15</span>Potential Improvements</a></li></ol></aside><div class="case-body"><section id="walkthrough" class="cs cs-walk" data-reveal><h2><span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span></span>Video Walkthrough</h2><p>Daniel walks through the E-commerce Shopping Assistant automation step by step.</p><div class="video video-yt"><button type="button" class="yt-facade" data-yt="https://www.youtube-nocookie.com/embed/a0wN48CIEk4?autoplay=1&amp;rel=0" data-title="I Built an AI Agent That Finds Products Based on Customer Preferences" aria-label="Play video: I Built an AI Agent That Finds Products Based on Customer Preferences"><img src="https://i.ytimg.com/vi/a0wN48CIEk4/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/a0wN48CIEk4/hqdefault.jpg'"><span class="yt-shade" aria-hidden="true"></span><span class="yt-play" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span></span><span class="yt-title">I Built an AI Agent That Finds Products Based on Customer Preferences</span></button></div><p class="video-link"><a href="https://youtu.be/a0wN48CIEk4" target="_blank" rel="noopener">Watch on YouTube <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a></p></section><section id="overview" class="cs" data-reveal><h2><span>01</span>Project Overview</h2><p class="lead">A conversational AI shopping assistant designed to help customers discover products from an online store catalogue.</p><p>Instead of requiring customers to manually search through product listings, the system allows them to describe what they want through a conversational interface.</p><p>The AI extracts the customer&#39;s preferences and the automation workflow searches a structured product catalogue for matching items.</p><dl class="facts"><div><dt>Category</dt><dd>AI Agents and E-commerce Automation</dd></div><div><dt>Status</dt><dd><span class="status status-prototype"><i aria-hidden="true"></i><span class="sr">Status: </span>Prototype · workflow development</span></dd></div><div><dt>Core tools</dt><dd>n8n, Telegram Bot API, Google Sheets, AI Agents</dd></div></dl></section><section id="context" class="cs" data-reveal><h2><span>02</span>Business Context</h2><p>Online stores may contain many products with different categories, colours, sizes, prices and availability.</p><p>Customers looking for a specific combination of product attributes may need to navigate several listings and filters before finding a suitable item.</p><p>This can make product discovery less convenient, especially when customers prefer to describe their requirements in ordinary language.</p></section><section id="problem" class="cs" data-reveal><h2><span>03</span>Problem Statement</h2><div class="problem-box"><p class="lead">The objective was to develop a conversational shopping assistant that could interpret customer requests, extract relevant product requirements and compare those requirements against a structured product catalogue.</p><p>The system needed to translate ordinary customer messages into structured search criteria that an automation workflow could use.</p></div></section><section id="why" class="cs" data-reveal><h2><span>04</span>Why the Problem Matters</h2><ul class="why"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Customers who cannot quickly find what they want may leave before they buy.</span></li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Listings and filters expect shoppers to think in the store&#39;s categories, not in their own words.</span></li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Combining several requirements at once, such as colour, size and budget, is where manual browsing is slowest.</span></li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Store staff answering &quot;do you have this in my size?&quot; messages by hand repeat the same catalogue search again and again.</span></li></ul></section><section id="objectives" class="cs" data-reveal><h2><span>05</span>Project Objectives</h2><ul class="ticks ticks-grid"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Allow customers to search using natural language.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Understand the customer&#39;s shopping intent.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Extract product attributes from conversational messages.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Connect an AI agent to a product catalogue.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Match customer preferences against available products.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Apply conditional filtering.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Present relevant results through Telegram.</li></ul></section><section id="approach" class="cs" data-reveal><h2><span>06</span>Proposed Automation Approach</h2><p>The design gives each part of the system one clear job. The AI agent handles understanding: it reads the customer&#39;s message and turns it into structured search criteria. n8n handles orchestration: it takes those criteria, searches the catalogue and filters the results.</p><p>Because the AI output is structured JSON, the matching logic can stay simple and predictable, and the catalogue can be updated in Google Sheets without changing the workflow.</p><figure class="ba"><div class="ba-grid"><div class="ba-col ba-manual"><p class="ba-h"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg>
+</span> Manual process</p><ol><li><span>1</span>Customer browses product listings</li><li><span>2</span>Applies filters one at a time</li><li><span>3</span>Checks sizes and prices on each product</li><li><span>4</span>Messages the store to confirm availability</li><li><span>5</span>Staff search the catalogue and reply</li></ol></div><div class="ba-arrow" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg>
+</span></div><div class="ba-col ba-auto"><p class="ba-h"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" />
+</svg>
+</span> Automated workflow</p><ol><li><span>1</span>Customer describes what they want in Telegram</li><li><span>2</span>The AI agent extracts their preferences as JSON</li><li><span>3</span>n8n filters the Google Sheets catalogue</li><li><span>4</span>Matching products are sent back in the same chat</li></ol></div></div><figcaption><span class="tag-illus">Conceptual comparison</span><span>Shows how the steps change. It is not a measured performance comparison.</span></figcaption></figure></section><section id="process" class="cs" data-reveal><h2><span>07</span>Process and Implementation</h2><ol class="stages"><li><span class="stage-n">Stage 1</span><h3>Creating the Customer Interface</h3><p>Telegram was integrated as the communication channel. Customers could interact with the shopping assistant by sending ordinary messages instead of navigating a traditional search form.</p><p>The interface provided the entry point for customer requests.</p></li><li><span class="stage-n">Stage 2</span><h3>AI Intent Recognition</h3><p>An AI agent was configured to interpret incoming messages and determine whether the customer was searching for products.</p><p>For example, a customer might send: &quot;I want to buy black sneakers, size 42, with a budget of 50,000.&quot; The AI agent was expected to understand that this was a product-search request and identify the relevant shopping preferences.</p></li><li><span class="stage-n">Stage 3</span><h3>Structured Information Extraction</h3><p>The AI agent extracted the customer&#39;s requirements into structured fields:</p><p>The extracted information was structured in JSON so that the downstream workflow could process it consistently.</p><ul class="stage-list"><li>Product name</li><li>Product category</li><li>Colour</li><li>Size</li><li>Maximum budget</li></ul></li><li><span class="stage-n">Stage 4</span><h3>Product Catalogue Integration</h3><p>Google Sheets was integrated as the product catalogue, with fields such as:</p><p>This provided a structured source of product information for the automation.</p><ul class="stage-list"><li>Product ID</li><li>Product name</li><li>Category</li><li>Colour</li><li>Available sizes</li><li>Price</li><li>Stock quantity</li><li>Image URL</li><li>Product URL</li><li>Description</li></ul></li><li><span class="stage-n">Stage 5</span><h3>Product Matching and Filtering</h3><p>n8n was used to compare the extracted customer preferences against the catalogue, evaluating category, colour, size and maximum budget.</p><p>Conditional logic filtered the catalogue and identified matching entries, turning a natural-language request into a structured product search.</p></li><li><span class="stage-n">Stage 6</span><h3>Preparing Customer Responses</h3><p>The matching products were prepared for presentation through Telegram.</p><p>Chat IDs were incorporated so that responses could be associated with the correct conversation, and Telegram inline keyboard interactions were added to support a more interactive customer experience.</p></li><li><span class="stage-n">Stage 7</span><h3>Testing</h3><p>The workflow was tested using different customer requests.</p><p>One test involved a request for sneakers, with the AI extracting product-search intent, a shoe category, black colour, size 42 and a maximum budget of 50,000. The product-matching workflow returned matching catalogue entries during testing.</p></li></ol></section><section id="architecture" class="cs" data-reveal><h2><span>08</span>Workflow Architecture Diagram</h2><p>Where information starts, where the AI works, which platform coordinates the workflow and where the result ends up. These are illustrations of the documented design, not screenshots of the real workflow.</p><div class="dg-list"><figure class="dg"><div class="dg-head"><p class="dg-title">Shopping assistant architecture</p><span class="tag-illus">Architecture illustration</span></div><div class="dg-canvas"><details class="dg-node k-actor"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Person</span><span class="dg-label">Customer</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Describes the product they want in an ordinary chat message.</p></details><span class="dg-edge" aria-hidden="true"><i></i><em>Natural-language message</em></span><details class="dg-node k-interface"><summary><span class="dg-ico"><span class="icon "><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span></span><span class="dg-txt"><span class="dg-kind">Interface</span><span class="dg-label">Telegram bot</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Receives the message, together with the chat ID that identifies the conversation.</p></details><span class="dg-edge" aria-hidden="true"><i></i></span><details class="dg-node k-ai"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">AI processing</span><span class="dg-label">AI agent</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Recognizes that the customer wants to search for a product and extracts the product, category, colour, size and budget.</p></details><span class="dg-edge" aria-hidden="true"><i></i><em>Intent recognition and attribute extraction</em></span><details class="dg-node k-data"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" />
+  <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Structured data</span><span class="dg-label">Structured JSON data</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">The extracted preferences as consistent fields that the workflow can read.</p></details><span class="dg-edge" aria-hidden="true"><i></i></span><details class="dg-node k-engine"><summary><span class="dg-ico"><span class="icon "><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></span></span><span class="dg-txt"><span class="dg-kind">Automation engine</span><span class="dg-label">n8n matching workflow</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Reads the catalogue and applies conditional filtering using the extracted fields.</p></details><span class="dg-edge" aria-hidden="true"><i></i><em>Search and conditional filtering</em></span><details class="dg-node k-app"><summary><span class="dg-ico"><span class="icon "><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></svg></span></span><span class="dg-txt"><span class="dg-kind">Connected app</span><span class="dg-label">Google Sheets product catalogue</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Holds product IDs, names, categories, colours, sizes, prices, stock, images, links and descriptions.</p></details><span class="dg-edge" aria-hidden="true"><i></i><em>Matching product records</em></span><details class="dg-node k-engine"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13 5h8" />
+  <path d="M13 12h8" />
+  <path d="M13 19h8" />
+  <path d="m3 17 2 2 4-4" />
+  <path d="m3 7 2 2 4-4" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Automation engine</span><span class="dg-label">Result processing</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Formats the matching products into a reply, with inline keyboard options.</p></details><span class="dg-edge" aria-hidden="true"><i></i></span><details class="dg-node k-output"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />
+  <path d="M20.7 3.3 9.34 14.66" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Output</span><span class="dg-label">Telegram customer response</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">The matching products are sent back to the same conversation using the chat ID.</p></details></div><figcaption><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 4.1 12 6" />
+  <path d="m5.1 8-2.9-.8" />
+  <path d="m6 12-1.9 2" />
+  <path d="M7.2 2.2 8 5.1" />
+  <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
+</svg>
+</span><span>Select any box to see what it does. AI handles understanding the customer&#39;s request. n8n handles orchestration and product matching.</span></figcaption></figure></div></section><section id="steps" class="cs" data-reveal><h2><span>09</span>Step-by-Step Workflow</h2><p>Select a step to see what happens at that point in the workflow.</p><ol class="sf"><li><details name="steps-ecommerce-shopping-assistant" open><summary><span class="sf-n">01</span><span class="sf-t">The customer sends a message</span><span class="sf-x" aria-hidden="true"></span></summary><p>For example: &quot;I want black sneakers, size 42, within my budget.&quot; No forms or filters are needed.</p></details></li><li><details name="steps-ecommerce-shopping-assistant"><summary><span class="sf-n">02</span><span class="sf-t">The Telegram trigger receives it</span><span class="sf-x" aria-hidden="true"></span></summary><p>n8n starts the workflow with the message text and the chat ID of the conversation.</p></details></li><li><details name="steps-ecommerce-shopping-assistant"><summary><span class="sf-n">03</span><span class="sf-t">The AI agent recognizes the intent</span><span class="sf-x" aria-hidden="true"></span></summary><p>It decides whether the message is a product search before any catalogue lookup happens.</p></details></li><li><details name="steps-ecommerce-shopping-assistant"><summary><span class="sf-n">04</span><span class="sf-t">Preferences are extracted as JSON</span><span class="sf-x" aria-hidden="true"></span></summary><p>Category, colour, size and maximum budget are pulled out of the message into structured fields.</p></details></li><li><details name="steps-ecommerce-shopping-assistant"><summary><span class="sf-n">05</span><span class="sf-t">n8n reads the product catalogue</span><span class="sf-x" aria-hidden="true"></span></summary><p>The workflow gets the product rows from the Google Sheets catalogue.</p></details></li><li><details name="steps-ecommerce-shopping-assistant"><summary><span class="sf-n">06</span><span class="sf-t">Conditional filtering finds matches</span><span class="sf-x" aria-hidden="true"></span></summary><p>Each product is compared with the extracted preferences, and only the matching entries are kept.</p></details></li><li><details name="steps-ecommerce-shopping-assistant"><summary><span class="sf-n">07</span><span class="sf-t">Results are sent back in Telegram</span><span class="sf-x" aria-hidden="true"></span></summary><p>The assistant replies in the same chat with the matching products, and inline keyboard buttons make the reply interactive.</p></details></li></ol><figure class="ai-ex"><div class="dg-head"><p class="dg-title">What the AI agent receives and produces</p><span class="tag-illus">Illustrative example</span></div><div class="ai-grid"><div class="ai-in"><p class="mono">Customer message in Telegram</p><p class="bubble bubble-in">I want to buy black sneakers, size 42, with a budget of 50,000.</p></div><div class="ai-mid" aria-hidden="true"><span class="ai-chip"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span> AI</span></div><div class="ai-out"><p class="mono">Structured extraction (JSON)</p><pre class="json"><code>{
+  <span class="jk">"intent"</span>: <span class="jv">"product_search"</span>,
+  <span class="jk">"product"</span>: <span class="jv">"sneakers"</span>,
+  <span class="jk">"category"</span>: <span class="jv">"shoes"</span>,
+  <span class="jk">"colour"</span>: <span class="jv">"black"</span>,
+  <span class="jk">"size"</span>: <span class="jv">"42"</span>,
+  <span class="jk">"max_budget"</span>: <span class="jv">"50000"</span>
+}</code></pre></div></div><div class="ai-resp"><p class="mono">Customer response (mockup)</p><p class="bubble bubble-out">Here are the black sneakers in size 42 within your budget. Tap a product to see its details.</p></div><figcaption>An illustrative example of structured extraction, based on the documented test request. It is not a screenshot of the live system. The real Telegram conversation is in the screenshots section.</figcaption></figure></section><section id="roles" class="cs" data-reveal><h2><span>10</span>Role of Each Technology</h2><p>How each component contributes, and what information it exchanges with the rest of the system.</p><ol class="roles"><li class="role"><div class="role-head"><span class="role-ico"><span class="icon " style="--brand:#26A5E4"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span></span><h3>Telegram</h3></div><p>Provides the customer-facing interface.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>The customer&#39;s message</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>The message and chat ID to n8n, then the reply to the customer</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg>
+</span></span><h3>AI Agent</h3></div><p>Understands natural-language messages and extracts shopping preferences.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>The message text</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>The search intent and product attributes</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon " style="--brand:#ffffff"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.043 23.968c.479-.004.953-.029 1.426-.094a11.805 11.805 0 003.146-.863 12.404 12.404 0 003.793-2.542 11.977 11.977 0 002.44-3.427 11.794 11.794 0 001.02-3.476c.149-1.16.135-2.346-.045-3.499a11.96 11.96 0 00-.793-2.788 11.197 11.197 0 00-.854-1.617c-1.168-1.837-2.861-3.314-4.81-4.3a12.835 12.835 0 00-2.172-.87h-.005c.119.063.24.132.345.201.12.074.239.146.351.225a8.93 8.93 0 011.559 1.33c1.063 1.145 1.797 2.548 2.218 4.041.284.982.434 1.998.495 3.017.044.743.044 1.491-.047 2.229-.149 1.27-.554 2.51-1.228 3.596a7.475 7.475 0 01-1.903 2.084c-1.244.928-2.877 1.482-4.436 1.114a3.916 3.916 0 01-.748-.258 4.692 4.692 0 01-.779-.45 6.08 6.08 0 01-1.244-1.105 6.507 6.507 0 01-1.049-1.747 7.366 7.366 0 01-.494-2.54c-.03-1.273.225-2.553.854-3.67a6.43 6.43 0 011.663-1.918c.225-.178.464-.333.704-.479l.016-.007a5.121 5.121 0 00-1.441-.12 4.963 4.963 0 00-1.228.24c-.359.12-.704.27-1.019.45a6.146 6.146 0 00-.733.494c-.211.18-.42.36-.615.555-1.123 1.153-1.768 2.682-2.022 4.256-.15.973-.15 1.96-.091 2.95.105 1.395.391 2.787.945 4.062a8.518 8.518 0 001.348 2.173 8.14 8.14 0 003.132 2.23 7.934 7.934 0 002.113.54c.074.015.149.015.209.015zm-2.934-.398a4.102 4.102 0 01-.45-.228 8.5 8.5 0 01-2.038-1.534c-1.094-1.137-1.827-2.566-2.247-4.08a15.184 15.184 0 01-.495-3.172 12.14 12.14 0 01.046-2.082c.135-1.257.495-2.501 1.124-3.58a6.889 6.889 0 011.783-2.053 6.23 6.23 0 011.633-.9 5.363 5.363 0 013.522-.045c.029 0 .029 0 .045.03.015.015.045.015.06.03.045.016.104.045.165.074.239.12.479.271.704.42a6.294 6.294 0 012.097 2.502c.42.914.615 1.934.631 2.938.014 1.079-.18 2.157-.645 3.146a6.42 6.42 0 01-2.638 2.832c.09.03.18.045.271.075.225.044.449.074.688.074 1.468.045 2.892-.66 3.94-1.647.195-.18.375-.375.54-.585.225-.27.435-.54.614-.823.239-.375.435-.75.614-1.154a8.112 8.112 0 00.509-1.664c.196-1.004.211-2.022.149-3.026-.135-2.022-.673-4.045-1.842-5.724a9.054 9.054 0 00-.555-.719 9.868 9.868 0 00-1.063-1.034 8.477 8.477 0 00-1.363-.915 9.927 9.927 0 00-1.692-.598l-.3-.06c-.209-.03-.42-.044-.634-.06a8.453 8.453 0 00-1.015.016c-.704.045-1.412.16-2.112.337C5.799 1.227 2.863 3.566 1.3 6.67A11.834 11.834 0 00.238 9.801a11.81 11.81 0 00-.104 3.775c.12 1.02.374 2.023.778 2.977.227.57.511 1.124.825 1.648 1.094 1.783 2.683 3.236 4.51 4.24.688.39 1.408.69 2.157.944.226.074.45.15.689.21z"/></svg></span></span><h3>JSON</h3></div><p>Structures extracted information for downstream processing.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>The AI agent&#39;s output</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>Consistent fields for the matching logic</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon " style="--brand:#FF91AC"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></span></span><h3>n8n</h3></div><p>Coordinates product matching, filtering and response preparation.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>The structured preferences and catalogue rows</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>The matching products, formatted for Telegram</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon " style="--brand:#34A853"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></svg></span></span><h3>Google Sheets</h3></div><p>Provides the structured product catalogue.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>Catalogue updates from the store</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>Product rows to the n8n workflow</dd></div></dl></li></ol></section><section id="solution" class="cs" data-reveal><h2><span>11</span>Solution and Expected Operational Value</h2><div class="solution"><p>Developed a conversational shopping assistant prototype that interprets customer requests, searches a structured product catalogue and identifies matching products based on customer preferences and budget.</p><p>The project demonstrates how AI information extraction, structured data, conditional logic and workflow orchestration can support a more interactive shopping experience.</p></div><h3 class="cs-sub">Expected operational value</h3><ul class="ticks"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>Customers can ask for exactly what they want in their own words.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>Several requirements are checked at once, instead of one filter at a time.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>Replies come from one structured catalogue, so product details stay consistent.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>The same workflow can serve many conversations, each tracked by its chat ID.</li></ul></section><section id="evidence" class="cs" data-reveal><h2><span>12</span>Screenshots and Demonstrations</h2><p>Real screenshots from Daniel's n8n workspace and test conversations. Select one to view it full size.</p><div class="gallery gallery-case"><figure class="shot"><button type="button" class="shot-btn" data-full="shopmate-telegram-chat.webp" data-caption="A test conversation with the ShopMate AI Assistant bot in Telegram. The customer asks for sneakers and the assistant replies with matching products, their colours, sizes, prices, stock and links." aria-label="View full size: Telegram chat with the ShopMate AI Assistant bot listing sneakers with colour, sizes, price, stock and product links"><img src="shopmate-telegram-chat.webp" alt="Telegram chat with the ShopMate AI Assistant bot listing sneakers with colour, sizes, price, stock and product links" loading="lazy" decoding="async" width="1162" height="1063"><span class="shot-zoom" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15 15 6 6" />
+  <path d="m15 9 6-6" />
+  <path d="M21 16v5h-5" />
+  <path d="M21 8V3h-5" />
+  <path d="M3 16v5h5" />
+  <path d="m3 21 6-6" />
+  <path d="M3 8V3h5" />
+  <path d="M9 9 3 3" />
+</svg>
+</span></span><span class="tag-real">Real screenshot</span></button><figcaption>A test conversation with the ShopMate AI Assistant bot in Telegram. The customer asks for sneakers and the assistant replies with matching products, their colours, sizes, prices, stock and links.</figcaption></figure><figure class="shot"><button type="button" class="shot-btn" data-full="shopmate-n8n-workflow.webp" data-caption="The n8n product-matching workflow. A Telegram trigger feeds a Basic LLM Chain with a structured output parser, an If step checks the request, Google Sheets rows are read and filtered in JavaScript, and the reply goes back to Telegram." aria-label="View full size: n8n workflow named E-Commerce AI Shopping assistant with Telegram Trigger, Edit Fields, Basic LLM Chain, If, Get rows in sheet, Code in JavaScript and Send a text message"><img src="shopmate-n8n-workflow.webp" alt="n8n workflow named E-Commerce AI Shopping assistant with Telegram Trigger, Edit Fields, Basic LLM Chain, If, Get rows in sheet, Code in JavaScript and Send a text message" loading="lazy" decoding="async" width="1503" height="819"><span class="shot-zoom" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15 15 6 6" />
+  <path d="m15 9 6-6" />
+  <path d="M21 16v5h-5" />
+  <path d="M21 8V3h-5" />
+  <path d="M3 16v5h5" />
+  <path d="m3 21 6-6" />
+  <path d="M3 8V3h5" />
+  <path d="M9 9 3 3" />
+</svg>
+</span></span><span class="tag-real">Real screenshot</span></button><figcaption>The n8n product-matching workflow. A Telegram trigger feeds a Basic LLM Chain with a structured output parser, an If step checks the request, Google Sheets rows are read and filtered in JavaScript, and the reply goes back to Telegram.</figcaption></figure></div><div class="ph-grid"><div class="ph-tile"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>
+</span><strong>AI information extraction output</strong><span>Screenshot to be added</span></div><div class="ph-tile"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>
+</span><strong>Google Sheets product catalogue</strong><span>Screenshot to be added</span></div><div class="ph-tile"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>
+</span><strong>Telegram inline keyboard interaction</strong><span>Screenshot to be added</span></div></div><p class="ev-video-note"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span>The full demonstration video is at the <a href="#walkthrough">top of this page</a>.</p></section><section id="challenges" class="cs" data-reveal><h2><span>13</span>Technical Challenges and Limitations</h2><ul class="dashes"><li>Results depend on the AI extracting attributes correctly. Unusual wording or a missing detail, such as no size, needs a follow-up question or a sensible default.</li><li>The assistant finds and suggests products. It does not take payment or place orders, and live payments are not supported.</li><li>The catalogue lives in Google Sheets, so stock and prices are only as current as the sheet.</li><li>This is a prototype, not a completed production e-commerce platform.</li></ul></section><section id="status" class="cs" data-reveal><h2><span>14</span>Current Project Status</h2><div class="status-box"><span class="status status-prototype"><i aria-hidden="true"></i><span class="sr">Status: </span>Prototype · workflow development</span><p>Prototype in workflow development. The product-matching flow has been tested with different customer requests in Telegram, including a request for black sneakers in size 42 with a budget of 50,000, which returned matching catalogue entries.</p></div></section><section id="improvements" class="cs" data-reveal><h2><span>15</span>Potential Improvements</h2><ul class="ideas"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Add buttons to add a product to a cart and check out.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Sync the catalogue directly from an online store platform.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Remember customer preferences across conversations.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Offer the same assistant on WhatsApp or a website chat.</li></ul></section><div class="case-end"><a class="next" href="projects-hospital-appointment-assistant.html"><span class="mono">Next case study</span><strong>Hospital Appointment Assistant</strong><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg>
+</span></a><div class="case-cta"><p>Have a similar process to automate?</p><a class="btn btn-primary" href="contact.html">Let's Work Together <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a></div></div></div></div></article></main><footer class="footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><p class="footer-name">Daniel Abodike</p><p class="eyebrow">AI Automation Engineer</p><p class="footer-desc">AI Automation Engineer designing AI-powered workflows, intelligent agents and integrations that turn manual business processes into automated systems.</p></div><nav aria-label="Footer"><ul class="footer-nav"><li><a href="index.html#top">Home</a></li><li><a href="index.html#expertise">Expertise</a></li><li><a href="projects.html">Projects</a></li><li><a href="index.html#services">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav><div class="footer-social"><ul class="social social-labels"><li><a href="https://linkedin.com/in/daniel-abodike" target="_blank" rel="noopener"><span class="icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"></path></svg></span><span>LinkedIn</span></a></li><li><a href="https://github.com/Bukbo" target="_blank" rel="noopener"><span class="icon "><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span><span>GitHub</span></a></li><li><a href="mailto:dondriven@gmail.com"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+</svg>
+</span><span>dondriven@gmail.com</span></a></li></ul></div></div><p class="footer-closing">Building smarter systems through intelligent automation.</p><div class="footer-base"><p>© 2026 Daniel Abodike. All rights reserved.</p><a href="#top" data-top>Back to top ↑</a></div></div></footer><div class="chat" data-chat><section class="chat-panel" id="chat-panel" role="dialog" aria-labelledby="chat-h" data-chat-panel hidden><header class="chat-head"><span class="chat-mark" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span></span><div><h2 id="chat-h">Ask about Daniel</h2><p>Answers from this website</p></div><button type="button" class="chat-reset" data-chat-reset>Start again</button><button type="button" class="chat-x" aria-label="Close chat" data-chat-close><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span></button></header><div class="chat-log" role="log" aria-label="Conversation" tabindex="0" data-chat-log></div><div class="chat-quick" role="group" aria-label="Suggested questions" data-chat-quick></div><form data-chat-form><label class="sr" for="chat-q">Ask about Daniel's projects, services or tools</label><input id="chat-q" type="text" maxlength="200" placeholder="Ask about projects, services, tools…" autocomplete="off"><button type="submit" aria-label="Send"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />
+  <path d="M20.7 3.3 9.34 14.66" />
+</svg>
+</span></button></form><p class="chat-note">An automated guide to this site. Nothing you type is sent anywhere.</p></section><button type="button" class="chat-open" aria-expanded="false" aria-controls="chat-panel" data-chat-open><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg>
+</span><span>Ask about my work</span></button><script type="application/json" data-chat-facts>{"name":"Daniel Abodike","title":"AI Automation Engineer","email":"dondriven@gmail.com","linkedin":"https://linkedin.com/in/daniel-abodike","github":"https://github.com/Bukbo","about":"I am Daniel Abodike, an AI Automation Engineer focused on designing and implementing intelligent systems that solve real-world business problems. My work revolves around building AI-powered workflows, developing conversational assistants, integrating applications and automating repetitive business processes.","method":["Discover","Design","Build","Optimize"],"services":[{"title":"Workflow and Process Automation","text":"Intelligent workflows that take over data entry, follow-ups, notifications and other repetitive operational tasks."},{"title":"AI Agents and Voice Assistants","text":"AI-powered chat and voice assistants that understand requests, process information and work with connected business applications."},{"title":"Customer Support Automation","text":"Automated customer interaction systems that handle enquiries, bookings and orders, and route each request to the right place."},{"title":"API and Application Integration","text":"Connecting business applications, APIs, databases and communication platforms into one coordinated system."}],"tools":[{"title":"Main tools","items":["n8n","Make.com","Zapier","Vapi","Telegram","Google Sheets","Gmail","JSON","Webhooks","REST APIs"]},{"title":"Workflow and Process Automation","items":["n8n","Make.com","Zapier","Workflow orchestration","Conditional logic","Automated notifications"]},{"title":"AI Agents and Voice Assistants","items":["AI agents","Vapi voice AI","LLM integrations","Conversational AI"]},{"title":"Customer Support Automation","items":["Telegram bots","Email classification and routing","Appointment booking","E-commerce assistants"]},{"title":"API and Application Integration","items":["REST APIs","Webhooks","JSON","Google Sheets","Email and database integrations"]}],"projects":[{"slug":"restaurant-concierge","title":"AI-Powered Restaurant Concierge","status":"Built automation","summary":"An AI-powered voice assistant that handles restaurant calls, captures food orders and reservation requests, records them in Google Sheets and alerts the owner on Telegram.","note":"Built automation. The voice assistant, n8n workflow, spreadsheet records and Telegram notifications were connected and tested together.","tech":["Vapi","n8n","Google Sheets","Telegram","AI Voice Agents","API Integrations"]},{"slug":"ecommerce-shopping-assistant","title":"AI E-commerce Shopping Assistant","status":"Prototype · workflow development","summary":"A Telegram shopping assistant that understands what a customer wants, from category and colour to size and budget, and finds matching products in a Google Sheets catalogue.","note":"Prototype in workflow development. The product-matching flow has been tested with different customer requests in Telegram, including a request for black sneakers in size 42 with a budget of 50,000, which returned matching catalogue entries.","tech":["n8n","Telegram Bot API","Google Sheets","AI Agents","JSON","Conditional Workflow Logic"]},{"slug":"hospital-appointment-assistant","title":"Hospital Appointment Assistant","status":"In development","summary":"An AI appointment assistant that talks patients through a booking request, collects their details and passes them to a dedicated appointment-processing workflow.","note":"In development. The conversation and the n8n agent have been tested in Telegram, as the screenshots and video show. This is not a live hospital deployment. The website chat integration is planned and not built, and there is no production patient database or confirmed booking system.","tech":["n8n","AI Agents","Conversational Interfaces","Workflow Tools","Structured Data Management"]},{"slug":"email-classification-routing","title":"AI Email Classification and Department Routing","status":"Automation project · deployment details to be documented","summary":"An AI workflow that reads incoming emails, identifies whether each one is an application, a complaint or an enquiry, and routes it to the right department.","note":"Automation project. Deployment details, including which email provider it connects to, are still to be documented.","tech":["n8n","AI Agents","Email Integrations","Conditional Workflow Automation"]}]}</script></div><dialog class="lightbox" data-lightbox aria-label="Screenshot"><form method="dialog"><button class="lightbox-x" aria-label="Close"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span></button></form><figure><img alt="" data-lightbox-img><figcaption data-lightbox-cap></figcaption></figure></dialog></body></html>

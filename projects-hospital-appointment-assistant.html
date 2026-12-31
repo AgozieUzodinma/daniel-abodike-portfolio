@@ -1,0 +1,1517 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hospital Appointment Assistant | Case Study | Daniel Abodike</title><meta name="description" content="Case study of an in-development AI hospital appointment assistant built with n8n and AI agents to collect and process patient booking information."><link rel="canonical" href="https://daniel-abodike.vercel.app/projects/hospital-appointment-assistant/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0B0D10"><meta property="og:type" content="website"><meta property="og:title" content="Hospital Appointment Assistant | Case Study | Daniel Abodike"><meta property="og:description" content="Case study of an in-development AI hospital appointment assistant built with n8n and AI agents to collect and process patient booking information."><meta property="og:url" content="https://daniel-abodike.vercel.app/projects/hospital-appointment-assistant/"><meta property="og:image" content="https://daniel-abodike.vercel.app/og-image.png"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Daniel Abodike","jobTitle":"AI Automation Engineer","email":"mailto:dondriven@gmail.com","url":"https://daniel-abodike.vercel.app/","sameAs":["https://linkedin.com/in/daniel-abodike","https://github.com/Bukbo"]}</script><script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body id="top"><a class="skip" href="#main">Skip to content</a><header class="topbar" data-topbar><div class="wrap topbar-in"><a class="wordmark" href="index.html#top" aria-label="Daniel Abodike, home"><span class="wm-dot" aria-hidden="true"></span>daniel abodike</a><nav id="main-nav" aria-label="Main"><ul><li><a href="projects.html">Projects</a></li><li><a href="about.html">About</a></li></ul></nav><a class="btn btn-light btn-sm talk" href="contact.html">Let's Talk <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu><span class="sr">Menu</span><i></i><i></i></button></div><nav class="mobile-nav" id="mobile-nav" aria-label="Main" hidden data-mobile-nav><ul><li><a href="projects.html">Projects</a></li><li><a href="about.html">About</a></li></ul><a class="btn btn-light" href="contact.html">Let's Talk <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a></nav></header><main id="main" tabindex="-1"><article class="case"><header class="case-hero"><div class="hero-bg case-bg" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div><div class="grain"></div></div><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="projects.html"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg>
+</span> All projects</a></nav><div class="case-meta"><span class="mono">Case study 03</span><span class="status status-development"><i aria-hidden="true"></i><span class="sr">Status: </span>In development</span></div><h1>Hospital Appointment Assistant</h1><p class="case-cat">Healthcare Administration Automation</p><p class="case-sum">An AI appointment assistant that talks patients through a booking request, collects their details and passes them to a dedicated appointment-processing workflow.</p><ul class="chips chips-lg" aria-label="Technology"><li><span class="icon "><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></span>n8n</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg>
+</span>AI Agents</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+  <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" />
+</svg>
+</span>Conversational Interfaces</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</svg>
+</span>Workflow Tools</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3v18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M3 15h18" />
+</svg>
+</span>Structured Data Management</li></ul></div></header><div class="wrap case-layout"><aside class="toc" aria-label="On this page"><p class="mono">On this page</p><ol><li><a href="#walkthrough" data-toc="walkthrough"><span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="12"
+  height="12"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span></span>Video Walkthrough</a></li><li><a href="#overview" data-toc="overview"><span>01</span>Project Overview</a></li><li><a href="#context" data-toc="context"><span>02</span>Business Context</a></li><li><a href="#problem" data-toc="problem"><span>03</span>Problem Statement</a></li><li><a href="#why" data-toc="why"><span>04</span>Why the Problem Matters</a></li><li><a href="#objectives" data-toc="objectives"><span>05</span>Project Objectives</a></li><li><a href="#approach" data-toc="approach"><span>06</span>Proposed Automation Approach</a></li><li><a href="#process" data-toc="process"><span>07</span>Process and Implementation</a></li><li><a href="#architecture" data-toc="architecture"><span>08</span>Workflow Architecture Diagram</a></li><li><a href="#steps" data-toc="steps"><span>09</span>Step-by-Step Workflow</a></li><li><a href="#roles" data-toc="roles"><span>10</span>Role of Each Technology</a></li><li><a href="#solution" data-toc="solution"><span>11</span>Solution and Operational Value</a></li><li><a href="#evidence" data-toc="evidence"><span>12</span>Screenshots and Demonstrations</a></li><li><a href="#challenges" data-toc="challenges"><span>13</span>Technical Challenges and Limitations</a></li><li><a href="#status" data-toc="status"><span>14</span>Current Project Status</a></li><li><a href="#improvements" data-toc="improvements"><span>15</span>Potential Improvements</a></li></ol></aside><div class="case-body"><section id="walkthrough" class="cs cs-walk" data-reveal><h2><span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span></span>Video Walkthrough</h2><p>Daniel walks through the Hospital Appointment Assistant automation step by step.</p><div class="video video-yt"><button type="button" class="yt-facade" data-yt="https://www.youtube-nocookie.com/embed/4FPASyPfCqU?autoplay=1&amp;rel=0" data-title="I Built an AI Agent That Books Hospital Appointments Automatically" aria-label="Play video: I Built an AI Agent That Books Hospital Appointments Automatically"><img src="https://i.ytimg.com/vi/4FPASyPfCqU/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/4FPASyPfCqU/hqdefault.jpg'"><span class="yt-shade" aria-hidden="true"></span><span class="yt-play" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span></span><span class="yt-title">I Built an AI Agent That Books Hospital Appointments Automatically</span></button></div><p class="video-link"><a href="https://youtu.be/4FPASyPfCqU" target="_blank" rel="noopener">Watch on YouTube <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a></p></section><section id="overview" class="cs" data-reveal><h2><span>01</span>Project Overview</h2><p class="lead">An AI-powered hospital appointment assistant designed to simplify appointment enquiries and automate the collection and processing of patient booking information.</p><p>The concept combines conversational AI with workflow automation to create a more organized appointment request process.</p><dl class="facts"><div><dt>Category</dt><dd>Healthcare Administration Automation</dd></div><div><dt>Status</dt><dd><span class="status status-development"><i aria-hidden="true"></i><span class="sr">Status: </span>In development</span></dd></div><div><dt>Core tools</dt><dd>n8n, AI Agents, Conversational Interfaces, Workflow Tools</dd></div></dl></section><section id="context" class="cs" data-reveal><h2><span>02</span>Business Context</h2><p>Healthcare facilities receive appointment enquiries from patients who need information about departments and assistance with scheduling consultations.</p><p>Administrative staff may need to communicate with patients, collect personal and appointment details, organize requests and transfer information into an appropriate record-keeping system.</p><p>When these processes are handled entirely through manual communication, they can create repetitive administrative work.</p></section><section id="problem" class="cs" data-reveal><h2><span>03</span>Problem Statement</h2><div class="problem-box"><p class="lead">The objective was to design an intelligent appointment assistant that can communicate with patients, understand their appointment needs, collect relevant booking information and pass that information into a dedicated backend workflow.</p><p>The system is intended to support appointment administration, not replace clinical staff or make medical decisions.</p></div></section><section id="why" class="cs" data-reveal><h2><span>04</span>Why the Problem Matters</h2><ul class="why"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Patients may have to wait for a reply just to ask which department to see or when they can come in.</span></li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Details gathered over several calls or messages are easy to record incompletely.</span></li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Administrative staff ask the same questions for every appointment request.</span></li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Inconsistent records make requests harder to review and follow up.</span></li></ul></section><section id="objectives" class="cs" data-reveal><h2><span>05</span>Project Objectives</h2><ul class="ticks ticks-grid"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Provide a conversational channel for appointment enquiries.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Understand patient appointment requests.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Collect the necessary booking information.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Identify the requested department.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Capture preferred dates and times.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Pass structured information into a dedicated workflow.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Organize appointment information for administrative review.</li></ul></section><section id="approach" class="cs" data-reveal><h2><span>06</span>Proposed Automation Approach</h2><p>The assistant guides the patient through a structured conversation instead of asking for every detail in one message. That keeps the interaction natural and lets the AI notice and ask for anything that is missing.</p><p>The design separates the conversation from the processing. The AI agent talks to the patient, and once the details are complete, the n8n Call Workflow Tool hands them to a dedicated appointment-processing workflow. The customer-facing interface can then change without rebuilding the backend.</p><figure class="ba"><div class="ba-grid"><div class="ba-col ba-manual"><p class="ba-h"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg>
+</span> Manual process</p><ol><li><span>1</span>Patient calls or messages the hospital</li><li><span>2</span>Staff answer questions about departments</li><li><span>3</span>Staff collect name, date, time and phone number</li><li><span>4</span>Staff write up the request</li><li><span>5</span>Staff organize the records for review</li></ol></div><div class="ba-arrow" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg>
+</span></div><div class="ba-col ba-auto"><p class="ba-h"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" />
+</svg>
+</span> Automated workflow</p><ol><li><span>1</span>Patient chats with the appointment assistant</li><li><span>2</span>The AI agent asks follow-up questions until the details are complete</li><li><span>3</span>Structured details are passed on by the Call Workflow Tool</li><li><span>4</span>A dedicated workflow organizes the request for staff review</li></ol></div></div><figcaption><span class="tag-illus">Conceptual comparison</span><span>Shows how the steps change. It is not a measured performance comparison.</span></figcaption></figure></section><section id="process" class="cs" data-reveal><h2><span>07</span>Process and Implementation</h2><ol class="stages"><li><span class="stage-n">Stage 1</span><h3>Designing the Conversational Experience</h3><p>The project began with the design of a conversational assistant capable of receiving appointment enquiries.</p><p>The assistant is intended to guide the patient through a structured conversation rather than asking for every detail in one message. This makes the interaction more natural and gives the system an opportunity to identify missing information.</p></li><li><span class="stage-n">Stage 2</span><h3>Configuring the AI Agent</h3><p>An AI agent was configured to understand appointment-related requests and guide the conversation.</p><p>Its intended responsibilities include identifying the patient&#39;s request, asking for relevant details and preparing the information for the automation workflow. The assistant should distinguish between an appointment enquiry and a confirmed appointment.</p></li><li><span class="stage-n">Stage 3</span><h3>Collecting Structured Information</h3><p>The information collection process was designed around these details:</p><p>The assistant collects missing details through follow-up questions. Once the required information is available, it is organized into a structured format.</p><ul class="stage-list"><li>Patient name</li><li>Requested department</li><li>Preferred appointment date</li><li>Preferred appointment time</li><li>Phone number</li></ul></li><li><span class="stage-n">Stage 4</span><h3>Workflow Orchestration with n8n</h3><p>n8n serves as the backend workflow orchestration layer.</p><p>The main workflow is designed to receive the conversational request and coordinate the appointment-processing steps. This separates the conversational experience from the backend processing logic.</p></li><li><span class="stage-n">Stage 5</span><h3>Dedicated Appointment Processing Workflow</h3><p>The n8n Call Workflow Tool was configured to pass structured appointment information into a dedicated appointment-processing workflow.</p><p>This separates the main AI conversation from the processing of appointment records, and makes the overall architecture easier to maintain and extend.</p></li><li><span class="stage-n">Stage 6</span><h3>Appointment Information Management</h3><p>The dedicated workflow is intended to organize the received information for administrative record management.</p><p>The final design can support additional checks, record storage and administrative notification features as the project develops.</p></li><li><span class="stage-n">Stage 7</span><h3>Website Chat Integration Plan</h3><p>The current conversational workflow uses Telegram as its entry point.</p><p>A planned improvement is a website chat widget through which patients can start a conversation directly from a hospital website. The customer-facing interface can change while the underlying n8n processing workflow stays reusable. This integration is planned and has not been built.</p></li></ol></section><section id="architecture" class="cs" data-reveal><h2><span>08</span>Workflow Architecture Diagram</h2><p>Where information starts, where the AI works, which platform coordinates the workflow and where the result ends up. These are illustrations of the documented design, not screenshots of the real workflow.</p><div class="dg-list"><figure class="dg"><div class="dg-head"><p class="dg-title">Appointment assistant architecture</p><span class="tag-illus">Architecture illustration</span></div><div class="dg-canvas"><details class="dg-node k-actor"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Person</span><span class="dg-label">Patient</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Starts a conversation to ask about or request an appointment.</p></details><span class="dg-edge" aria-hidden="true"><i></i></span><details class="dg-node k-interface"><summary><span class="dg-ico"><span class="icon "><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span></span><span class="dg-txt"><span class="dg-kind">Interface</span><span class="dg-label">Conversational interface</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">The chat where the patient talks to the assistant. Telegram is the current entry point.</p></details><span class="dg-edge" aria-hidden="true"><i></i></span><details class="dg-node k-ai"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">AI processing</span><span class="dg-label">AI appointment assistant</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Understands the request and asks follow-up questions until the required details are collected. It uses conversation memory.</p></details><span class="dg-edge" aria-hidden="true"><i></i><em>Understands the request and collects the required details</em></span><details class="dg-node k-data"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" />
+  <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Structured data</span><span class="dg-label">Structured appointment information</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Patient name, department, preferred date, preferred time and phone number as consistent fields.</p></details><span class="dg-edge" aria-hidden="true"><i></i></span><details class="dg-node k-engine"><summary><span class="dg-ico"><span class="icon "><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></span></span><span class="dg-txt"><span class="dg-kind">Automation engine</span><span class="dg-label">n8n main workflow</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Receives the conversation and coordinates the appointment-processing steps.</p></details><span class="dg-edge" aria-hidden="true"><i></i></span><details class="dg-node k-engine"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Automation engine</span><span class="dg-label">Call Workflow Tool</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Passes the structured details from the main workflow to the dedicated processing workflow.</p></details><span class="dg-edge" aria-hidden="true"><i></i></span><details class="dg-node k-engine"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2 13h8" />
+  <path d="M2 9V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1" />
+  <path d="m7 16 3-3-3-3" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Automation engine</span><span class="dg-label">Dedicated appointment processing workflow</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Handles the appointment records separately from the conversation, so it is easier to maintain and extend.</p></details><span class="dg-edge" aria-hidden="true"><i></i></span><details class="dg-node k-output"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+  <path d="M12 11h4" />
+  <path d="M12 16h4" />
+  <path d="M8 11h.01" />
+  <path d="M8 16h.01" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Output</span><span class="dg-label">Appointment information management</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">The request is organized for administrative staff to review. It is not an automatic confirmation.</p></details></div><figcaption><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 4.1 12 6" />
+  <path d="m5.1 8-2.9-.8" />
+  <path d="m6 12-1.9 2" />
+  <path d="M7.2 2.2 8 5.1" />
+  <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
+</svg>
+</span><span>Select any box to see what it does. The conversation and the appointment processing run in separate workflows.</span></figcaption></figure><figure class="dg dg-planned"><div class="dg-head"><p class="dg-title">Planned Interface Architecture</p><span class="tag-illus tag-planned">Planned, not built</span></div><div class="dg-canvas"><div class="dg-row dg-inputs" style="--c:2"><div class="dg-col"><details class="dg-node k-interface"><summary><span class="dg-ico"><span class="icon "><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span></span><span class="dg-txt"><span class="dg-kind">Interface</span><span class="dg-label">Telegram chat</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">The current entry point, used in testing.</p></details><span class="dg-edge dg-edge-short" aria-hidden="true"><i></i></span></div><div class="dg-col"><details class="dg-node k-interface"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Interface</span><span class="dg-label">Website chat (planned)</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">A planned chat widget on a hospital website. Not built yet.</p></details><span class="dg-edge dg-edge-short" aria-hidden="true"><i></i></span></div></div><span class="dg-merge" style="--c:2" aria-hidden="true"></span><span class="dg-edge dg-edge-short" aria-hidden="true"><i></i></span><details class="dg-node k-ai"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">AI processing</span><span class="dg-label">Conversational AI assistant</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">The same assistant handles conversations from either entry point.</p></details><span class="dg-edge" aria-hidden="true"><i></i></span><details class="dg-node k-engine"><summary><span class="dg-ico"><span class="icon "><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></span></span><span class="dg-txt"><span class="dg-kind">Automation engine</span><span class="dg-label">n8n backend</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">The same appointment-processing workflows, reused whatever the interface.</p></details></div><figcaption><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 4.1 12 6" />
+  <path d="m5.1 8-2.9-.8" />
+  <path d="m6 12-1.9 2" />
+  <path d="M7.2 2.2 8 5.1" />
+  <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
+</svg>
+</span><span>Select any box to see what it does. Telegram is the current entry point. The website chat is a planned addition that would reuse the same backend.</span></figcaption></figure></div></section><section id="steps" class="cs" data-reveal><h2><span>09</span>Step-by-Step Workflow</h2><p>Select a step to see what happens at that point in the workflow.</p><ol class="sf"><li><details name="steps-hospital-appointment-assistant" open><summary><span class="sf-n">01</span><span class="sf-t">The patient starts a chat</span><span class="sf-x" aria-hidden="true"></span></summary><p>For example: &quot;I need to see a doctor on Friday.&quot; The patient can begin with a single sentence.</p></details></li><li><details name="steps-hospital-appointment-assistant"><summary><span class="sf-n">02</span><span class="sf-t">The assistant identifies the request</span><span class="sf-x" aria-hidden="true"></span></summary><p>The AI agent recognizes an appointment enquiry and keeps the conversation in memory.</p></details></li><li><details name="steps-hospital-appointment-assistant"><summary><span class="sf-n">03</span><span class="sf-t">It asks for the department</span><span class="sf-x" aria-hidden="true"></span></summary><p>If the patient has not said which department they need, the assistant asks.</p></details></li><li><details name="steps-hospital-appointment-assistant"><summary><span class="sf-n">04</span><span class="sf-t">It confirms the preferred date and time</span><span class="sf-x" aria-hidden="true"></span></summary><p>The assistant checks details such as the day, date and year, as the test conversation shows.</p></details></li><li><details name="steps-hospital-appointment-assistant"><summary><span class="sf-n">05</span><span class="sf-t">It collects the name and phone number</span><span class="sf-x" aria-hidden="true"></span></summary><p>The remaining required details are gathered through short follow-up questions.</p></details></li><li><details name="steps-hospital-appointment-assistant"><summary><span class="sf-n">06</span><span class="sf-t">The Call Workflow Tool passes the details on</span><span class="sf-x" aria-hidden="true"></span></summary><p>Once complete, the structured information is handed to the dedicated appointment-processing workflow.</p></details></li><li><details name="steps-hospital-appointment-assistant"><summary><span class="sf-n">07</span><span class="sf-t">The request is organized for staff</span><span class="sf-x" aria-hidden="true"></span></summary><p>The workflow organizes the appointment information for administrative review. An enquiry is kept distinct from a confirmed appointment.</p></details></li></ol><figure class="ai-ex"><div class="dg-head"><p class="dg-title">What the assistant receives and produces</p><span class="tag-illus">Illustrative example</span></div><div class="ai-grid"><div class="ai-in"><p class="mono">Patient message</p><p class="bubble bubble-in">I need to see a doctor on Friday.</p></div><div class="ai-mid" aria-hidden="true"><span class="ai-chip"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span> AI</span></div><div class="ai-out"><p class="mono">Structured appointment details (after follow-up questions)</p><pre class="json"><code>{
+  <span class="jk">"intent"</span>: <span class="jv">"appointment_request"</span>,
+  <span class="jk">"department"</span>: <span class="jv">"[asked by the assistant]"</span>,
+  <span class="jk">"preferred_date"</span>: <span class="jv">"Friday [date and year confirmed]"</span>,
+  <span class="jk">"preferred_time"</span>: <span class="jv">"[asked by the assistant]"</span>,
+  <span class="jk">"patient_name"</span>: <span class="jv">"[collected]"</span>,
+  <span class="jk">"phone_number"</span>: <span class="jv">"[collected]"</span>
+}</code></pre></div></div><figcaption>An illustrative example. To respect patient privacy it uses no real names or numbers: bracketed values show what the assistant collects in the conversation.</figcaption></figure></section><section id="roles" class="cs" data-reveal><h2><span>10</span>Role of Each Technology</h2><p>How each component contributes, and what information it exchanges with the rest of the system.</p><ol class="roles"><li class="role"><div class="role-head"><span class="role-ico"><span class="icon " style="--brand:#26A5E4"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span></span><h3>Conversational interface</h3></div><p>Gives patients a chat in which to make an appointment enquiry. Telegram today, with a website chat planned.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>The patient&#39;s messages</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>Each message to the AI agent, and the agent&#39;s replies back to the patient</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg>
+</span></span><h3>AI Agent</h3></div><p>Understands appointment requests, guides the conversation and asks for missing details.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>Patient messages and conversation memory</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>Structured appointment information</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon " style="--brand:#FF91AC"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></span></span><h3>n8n main workflow</h3></div><p>Orchestrates the conversation and the processing steps.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>The conversation and the agent&#39;s output</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>Structured details to the Call Workflow Tool</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" />
+</svg>
+</span></span><h3>Call Workflow Tool</h3></div><p>Connects the main workflow to the dedicated processing workflow.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>Complete, structured booking details</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>Those details into the appointment-processing workflow</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3v18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M3 15h18" />
+</svg>
+</span></span><h3>Structured data management</h3></div><p>Organizes appointment information consistently for administration.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>Appointment details from the processing workflow</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>Organized records for staff to review</dd></div></dl></li></ol></section><section id="solution" class="cs" data-reveal><h2><span>11</span>Solution and Expected Operational Value</h2><div class="solution"><p>An AI-powered appointment assistant workflow in development, designed to collect patient booking information, process appointment requests and organize information for healthcare administration.</p><p>The project demonstrates the use of conversational AI, structured information collection, reusable n8n workflows and modular workflow architecture.</p></div><h3 class="cs-sub">Expected operational value</h3><ul class="ticks"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>Patients can start an appointment request at any time through a chat.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>Requests reach staff with the same fields every time.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>Staff no longer have to ask every patient the same basic questions.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>The interface can change, for example to a website chat, without rebuilding the processing workflow.</li></ul></section><section id="evidence" class="cs" data-reveal><h2><span>12</span>Screenshots and Demonstrations</h2><p>Real screenshots from Daniel's n8n workspace and test conversations. Select one to view it full size.</p><div class="gallery gallery-case"><figure class="shot"><button type="button" class="shot-btn" data-full="hospital-telegram-chat.webp" data-caption="A test conversation with the assistant in Telegram. It asks which department the patient wants, then the preferred date, and checks the year before confirming the request." aria-label="View full size: Telegram test conversation with the Good Care Hospital Assistant bot asking for department, preferred date and year"><img src="hospital-telegram-chat.webp" alt="Telegram test conversation with the Good Care Hospital Assistant bot asking for department, preferred date and year" loading="lazy" decoding="async" width="1162" height="1069"><span class="shot-zoom" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15 15 6 6" />
+  <path d="m15 9 6-6" />
+  <path d="M21 16v5h-5" />
+  <path d="M21 8V3h-5" />
+  <path d="M3 16v5h5" />
+  <path d="m3 21 6-6" />
+  <path d="M3 8V3h5" />
+  <path d="M9 9 3 3" />
+</svg>
+</span></span><span class="tag-real">Real screenshot</span></button><figcaption>A test conversation with the assistant in Telegram. It asks which department the patient wants, then the preferred date, and checks the year before confirming the request.</figcaption></figure><figure class="shot"><button type="button" class="shot-btn" data-full="hospital-n8n-agent.webp" data-caption="The AI agent in the main n8n workflow, connected to a chat model, conversation memory, Google Sheets tools and the Call Workflow Tool that hands booking details to the appointment-processing workflow." aria-label="View full size: n8n AI Agent connected to a chat model, Simple Memory, Google Sheets tools and a Call Hospital workflow tool"><img src="hospital-n8n-agent.webp" alt="n8n AI Agent connected to a chat model, Simple Memory, Google Sheets tools and a Call Hospital workflow tool" loading="lazy" decoding="async" width="1600" height="767"><span class="shot-zoom" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15 15 6 6" />
+  <path d="m15 9 6-6" />
+  <path d="M21 16v5h-5" />
+  <path d="M21 8V3h-5" />
+  <path d="M3 16v5h5" />
+  <path d="m3 21 6-6" />
+  <path d="M3 8V3h5" />
+  <path d="M9 9 3 3" />
+</svg>
+</span></span><span class="tag-real">Real screenshot</span></button><figcaption>The AI agent in the main n8n workflow, connected to a chat model, conversation memory, Google Sheets tools and the Call Workflow Tool that hands booking details to the appointment-processing workflow.</figcaption></figure></div><div class="ph-grid"><div class="ph-tile"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>
+</span><strong>AI agent configuration (prompt and settings)</strong><span>Screenshot to be added</span></div><div class="ph-tile"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>
+</span><strong>Call Workflow Tool configuration</strong><span>Screenshot to be added</span></div><div class="ph-tile"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>
+</span><strong>Dedicated appointment-processing workflow</strong><span>Screenshot to be added</span></div><div class="ph-tile"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>
+</span><strong>Illustrative appointment data records</strong><span>Screenshot to be added</span></div></div><p class="ev-video-note"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span>The full demonstration video is at the <a href="#walkthrough">top of this page</a>.</p></section><section id="challenges" class="cs" data-reveal><h2><span>13</span>Technical Challenges and Limitations</h2><div class="notice"><p class="notice-h"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg>
+</span>Healthcare workflow considerations</p><p>This assistant is intended for administrative appointment support only. It is designed with privacy in mind and should not:</p><ul><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span>Diagnose medical conditions</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span>Recommend treatment</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span>Replace medical professionals</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span>Automatically confirm appointments without a verified scheduling process</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span>Expose patient information unnecessarily</li></ul></div><ul class="dashes"><li>Conversations must cope with incomplete or changing answers, such as a patient giving a day without a date. The test conversation shows the assistant checking the year before going further.</li><li>Not yet connected to a real hospital&#39;s scheduling or records system.</li><li>Handling real patient information would require privacy safeguards, consent and access controls before any deployment.</li></ul></section><section id="status" class="cs" data-reveal><h2><span>14</span>Current Project Status</h2><div class="status-box"><span class="status status-development"><i aria-hidden="true"></i><span class="sr">Status: </span>In development</span><p>In development. The conversation and the n8n agent have been tested in Telegram, as the screenshots and video show.</p><p>This is not a live hospital deployment. The website chat integration is planned and not built, and there is no production patient database or confirmed booking system.</p></div></section><section id="improvements" class="cs" data-reveal><h2><span>15</span>Potential Improvements</h2><ul class="ideas"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Check real appointment availability for each department.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Send patients an automatic confirmation and reminder once a verified scheduling process exists.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Offer the assistant through a hospital website chat or WhatsApp.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Add a simple dashboard for administrative staff.</li></ul></section><div class="case-end"><a class="next" href="projects-email-classification-routing.html"><span class="mono">Next case study</span><strong>AI Email Classification and Department Routing</strong><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg>
+</span></a><div class="case-cta"><p>Have a similar process to automate?</p><a class="btn btn-primary" href="contact.html">Let's Work Together <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a></div></div></div></div></article></main><footer class="footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><p class="footer-name">Daniel Abodike</p><p class="eyebrow">AI Automation Engineer</p><p class="footer-desc">AI Automation Engineer designing AI-powered workflows, intelligent agents and integrations that turn manual business processes into automated systems.</p></div><nav aria-label="Footer"><ul class="footer-nav"><li><a href="index.html#top">Home</a></li><li><a href="index.html#expertise">Expertise</a></li><li><a href="projects.html">Projects</a></li><li><a href="index.html#services">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav><div class="footer-social"><ul class="social social-labels"><li><a href="https://linkedin.com/in/daniel-abodike" target="_blank" rel="noopener"><span class="icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"></path></svg></span><span>LinkedIn</span></a></li><li><a href="https://github.com/Bukbo" target="_blank" rel="noopener"><span class="icon "><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span><span>GitHub</span></a></li><li><a href="mailto:dondriven@gmail.com"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+</svg>
+</span><span>dondriven@gmail.com</span></a></li></ul></div></div><p class="footer-closing">Building smarter systems through intelligent automation.</p><div class="footer-base"><p>© 2026 Daniel Abodike. All rights reserved.</p><a href="#top" data-top>Back to top ↑</a></div></div></footer><div class="chat" data-chat><section class="chat-panel" id="chat-panel" role="dialog" aria-labelledby="chat-h" data-chat-panel hidden><header class="chat-head"><span class="chat-mark" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span></span><div><h2 id="chat-h">Ask about Daniel</h2><p>Answers from this website</p></div><button type="button" class="chat-reset" data-chat-reset>Start again</button><button type="button" class="chat-x" aria-label="Close chat" data-chat-close><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span></button></header><div class="chat-log" role="log" aria-label="Conversation" tabindex="0" data-chat-log></div><div class="chat-quick" role="group" aria-label="Suggested questions" data-chat-quick></div><form data-chat-form><label class="sr" for="chat-q">Ask about Daniel's projects, services or tools</label><input id="chat-q" type="text" maxlength="200" placeholder="Ask about projects, services, tools…" autocomplete="off"><button type="submit" aria-label="Send"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />
+  <path d="M20.7 3.3 9.34 14.66" />
+</svg>
+</span></button></form><p class="chat-note">An automated guide to this site. Nothing you type is sent anywhere.</p></section><button type="button" class="chat-open" aria-expanded="false" aria-controls="chat-panel" data-chat-open><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg>
+</span><span>Ask about my work</span></button><script type="application/json" data-chat-facts>{"name":"Daniel Abodike","title":"AI Automation Engineer","email":"dondriven@gmail.com","linkedin":"https://linkedin.com/in/daniel-abodike","github":"https://github.com/Bukbo","about":"I am Daniel Abodike, an AI Automation Engineer focused on designing and implementing intelligent systems that solve real-world business problems. My work revolves around building AI-powered workflows, developing conversational assistants, integrating applications and automating repetitive business processes.","method":["Discover","Design","Build","Optimize"],"services":[{"title":"Workflow and Process Automation","text":"Intelligent workflows that take over data entry, follow-ups, notifications and other repetitive operational tasks."},{"title":"AI Agents and Voice Assistants","text":"AI-powered chat and voice assistants that understand requests, process information and work with connected business applications."},{"title":"Customer Support Automation","text":"Automated customer interaction systems that handle enquiries, bookings and orders, and route each request to the right place."},{"title":"API and Application Integration","text":"Connecting business applications, APIs, databases and communication platforms into one coordinated system."}],"tools":[{"title":"Main tools","items":["n8n","Make.com","Zapier","Vapi","Telegram","Google Sheets","Gmail","JSON","Webhooks","REST APIs"]},{"title":"Workflow and Process Automation","items":["n8n","Make.com","Zapier","Workflow orchestration","Conditional logic","Automated notifications"]},{"title":"AI Agents and Voice Assistants","items":["AI agents","Vapi voice AI","LLM integrations","Conversational AI"]},{"title":"Customer Support Automation","items":["Telegram bots","Email classification and routing","Appointment booking","E-commerce assistants"]},{"title":"API and Application Integration","items":["REST APIs","Webhooks","JSON","Google Sheets","Email and database integrations"]}],"projects":[{"slug":"restaurant-concierge","title":"AI-Powered Restaurant Concierge","status":"Built automation","summary":"An AI-powered voice assistant that handles restaurant calls, captures food orders and reservation requests, records them in Google Sheets and alerts the owner on Telegram.","note":"Built automation. The voice assistant, n8n workflow, spreadsheet records and Telegram notifications were connected and tested together.","tech":["Vapi","n8n","Google Sheets","Telegram","AI Voice Agents","API Integrations"]},{"slug":"ecommerce-shopping-assistant","title":"AI E-commerce Shopping Assistant","status":"Prototype · workflow development","summary":"A Telegram shopping assistant that understands what a customer wants, from category and colour to size and budget, and finds matching products in a Google Sheets catalogue.","note":"Prototype in workflow development. The product-matching flow has been tested with different customer requests in Telegram, including a request for black sneakers in size 42 with a budget of 50,000, which returned matching catalogue entries.","tech":["n8n","Telegram Bot API","Google Sheets","AI Agents","JSON","Conditional Workflow Logic"]},{"slug":"hospital-appointment-assistant","title":"Hospital Appointment Assistant","status":"In development","summary":"An AI appointment assistant that talks patients through a booking request, collects their details and passes them to a dedicated appointment-processing workflow.","note":"In development. The conversation and the n8n agent have been tested in Telegram, as the screenshots and video show. This is not a live hospital deployment. The website chat integration is planned and not built, and there is no production patient database or confirmed booking system.","tech":["n8n","AI Agents","Conversational Interfaces","Workflow Tools","Structured Data Management"]},{"slug":"email-classification-routing","title":"AI Email Classification and Department Routing","status":"Automation project · deployment details to be documented","summary":"An AI workflow that reads incoming emails, identifies whether each one is an application, a complaint or an enquiry, and routes it to the right department.","note":"Automation project. Deployment details, including which email provider it connects to, are still to be documented.","tech":["n8n","AI Agents","Email Integrations","Conditional Workflow Automation"]}]}</script></div><dialog class="lightbox" data-lightbox aria-label="Screenshot"><form method="dialog"><button class="lightbox-x" aria-label="Close"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span></button></form><figure><img alt="" data-lightbox-img><figcaption data-lightbox-cap></figcaption></figure></dialog></body></html>

@@ -1,0 +1,1049 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI-Powered Restaurant Concierge | Case Study | Daniel Abodike</title><meta name="description" content="Case study of an AI-powered restaurant concierge built with Vapi, n8n, Google Sheets and Telegram to automate food orders and reservation requests by voice."><link rel="canonical" href="https://daniel-abodike.vercel.app/projects/restaurant-concierge/"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0B0D10"><meta property="og:type" content="website"><meta property="og:title" content="AI-Powered Restaurant Concierge | Case Study | Daniel Abodike"><meta property="og:description" content="Case study of an AI-powered restaurant concierge built with Vapi, n8n, Google Sheets and Telegram to automate food orders and reservation requests by voice."><meta property="og:url" content="https://daniel-abodike.vercel.app/projects/restaurant-concierge/"><meta property="og:image" content="https://daniel-abodike.vercel.app/og-image.png"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Daniel Abodike","jobTitle":"AI Automation Engineer","email":"mailto:dondriven@gmail.com","url":"https://daniel-abodike.vercel.app/","sameAs":["https://linkedin.com/in/daniel-abodike","https://github.com/Bukbo"]}</script><script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body id="top"><a class="skip" href="#main">Skip to content</a><header class="topbar" data-topbar><div class="wrap topbar-in"><a class="wordmark" href="index.html#top" aria-label="Daniel Abodike, home"><span class="wm-dot" aria-hidden="true"></span>daniel abodike</a><nav id="main-nav" aria-label="Main"><ul><li><a href="projects.html">Projects</a></li><li><a href="about.html">About</a></li></ul></nav><a class="btn btn-light btn-sm talk" href="contact.html">Let's Talk <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu><span class="sr">Menu</span><i></i><i></i></button></div><nav class="mobile-nav" id="mobile-nav" aria-label="Main" hidden data-mobile-nav><ul><li><a href="projects.html">Projects</a></li><li><a href="about.html">About</a></li></ul><a class="btn btn-light" href="contact.html">Let's Talk <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a></nav></header><main id="main" tabindex="-1"><article class="case"><header class="case-hero"><div class="hero-bg case-bg" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div><div class="grain"></div></div><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="projects.html"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg>
+</span> All projects</a></nav><div class="case-meta"><span class="mono">Case study 01</span><span class="status status-built"><i aria-hidden="true"></i><span class="sr">Status: </span>Built automation</span></div><h1>AI-Powered Restaurant Concierge</h1><p class="case-cat">Voice AI and Business Process Automation</p><p class="case-sum">An AI-powered voice assistant that handles restaurant calls, captures food orders and reservation requests, records them in Google Sheets and alerts the owner on Telegram.</p><ul class="chips chips-lg" aria-label="Technology"><li><span class="icon-text " style="--s:15px" aria-hidden="true">Vapi</span>Vapi</li><li><span class="icon "><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></span>n8n</li><li><span class="icon "><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></svg></span>Google Sheets</li><li><span class="icon "><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span>Telegram</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 19v3" />
+  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+  <rect x="9" y="2" width="6" height="13" rx="3" />
+</svg>
+</span>AI Voice Agents</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 22v-5" />
+  <path d="M15 8V2" />
+  <path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z" />
+  <path d="M9 8V2" />
+</svg>
+</span>API Integrations</li></ul></div></header><div class="wrap case-layout"><aside class="toc" aria-label="On this page"><p class="mono">On this page</p><ol><li><a href="#walkthrough" data-toc="walkthrough"><span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="12"
+  height="12"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span></span>Video Walkthrough</a></li><li><a href="#overview" data-toc="overview"><span>01</span>Project Overview</a></li><li><a href="#context" data-toc="context"><span>02</span>Business Context</a></li><li><a href="#problem" data-toc="problem"><span>03</span>Problem Statement</a></li><li><a href="#why" data-toc="why"><span>04</span>Why the Problem Matters</a></li><li><a href="#objectives" data-toc="objectives"><span>05</span>Project Objectives</a></li><li><a href="#approach" data-toc="approach"><span>06</span>Proposed Automation Approach</a></li><li><a href="#process" data-toc="process"><span>07</span>Process and Implementation</a></li><li><a href="#architecture" data-toc="architecture"><span>08</span>Workflow Architecture Diagram</a></li><li><a href="#steps" data-toc="steps"><span>09</span>Step-by-Step Workflow</a></li><li><a href="#roles" data-toc="roles"><span>10</span>Role of Each Technology</a></li><li><a href="#solution" data-toc="solution"><span>11</span>Solution and Operational Value</a></li><li><a href="#evidence" data-toc="evidence"><span>12</span>Screenshots and Demonstrations</a></li><li><a href="#challenges" data-toc="challenges"><span>13</span>Technical Challenges and Limitations</a></li><li><a href="#status" data-toc="status"><span>14</span>Current Project Status</a></li><li><a href="#improvements" data-toc="improvements"><span>15</span>Potential Improvements</a></li></ol></aside><div class="case-body"><section id="walkthrough" class="cs cs-walk" data-reveal><h2><span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span></span>Video Walkthrough</h2><p>Daniel walks through the Restaurant Concierge automation step by step.</p><div class="video video-yt"><button type="button" class="yt-facade" data-yt="https://www.youtube-nocookie.com/embed/u9_TYI82apI?autoplay=1&amp;rel=0" data-title="I Built a Restaurant Voice Assistant That Never Misses a Customer Call" aria-label="Play video: I Built a Restaurant Voice Assistant That Never Misses a Customer Call"><img src="https://i.ytimg.com/vi/u9_TYI82apI/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/u9_TYI82apI/hqdefault.jpg'"><span class="yt-shade" aria-hidden="true"></span><span class="yt-play" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span></span><span class="yt-title">I Built a Restaurant Voice Assistant That Never Misses a Customer Call</span></button></div><p class="video-link"><a href="https://youtu.be/u9_TYI82apI" target="_blank" rel="noopener">Watch on YouTube <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="14"
+  height="14"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a></p></section><section id="overview" class="cs" data-reveal><h2><span>01</span>Project Overview</h2><p class="lead">An AI-powered restaurant assistant designed to automate customer interactions, food orders and reservation requests through voice conversations.</p><p>The system combines a conversational voice interface with workflow automation and application integrations to organize customer requests and communicate important information to restaurant management.</p><dl class="facts"><div><dt>Category</dt><dd>Voice AI and Business Process Automation</dd></div><div><dt>Status</dt><dd><span class="status status-built"><i aria-hidden="true"></i><span class="sr">Status: </span>Built automation</span></dd></div><div><dt>Core tools</dt><dd>Vapi, n8n, Google Sheets, Telegram</dd></div></dl></section><section id="context" class="cs" data-reveal><h2><span>02</span>Business Context</h2><p>Restaurants regularly receive customer calls involving menu enquiries, food orders, reservation requests and other questions.</p><p>These conversations often require staff to listen, collect relevant information, record requests and communicate the details to the appropriate person.</p><p>As the volume of interactions increases, managing these tasks manually can become repetitive and make it difficult to maintain organized records.</p><p>The project explores how voice AI and workflow automation can support this process.</p></section><section id="problem" class="cs" data-reveal><h2><span>03</span>Problem Statement</h2><div class="problem-box"><p class="lead">The challenge was to develop a voice-based assistant capable of handling common restaurant interactions and passing important customer information into an organized backend workflow.</p><p>The system needed to do more than simply answer questions. It needed to recognize the nature of a customer&#39;s request, collect relevant details, structure the information and communicate it to restaurant management.</p></div></section><section id="why" class="cs" data-reveal><h2><span>04</span>Why the Problem Matters</h2><ul class="why"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Calls that come in while staff are busy can go unanswered, and an unanswered call can mean a lost order or booking.</span></li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Details taken down by hand during a busy shift are easy to lose or record inconsistently.</span></li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>When requests sit in separate conversations, management has no single, organized view of orders and reservations.</span></li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" x2="12" y1="8" y2="12" />
+  <line x1="12" x2="12.01" y1="16" y2="16" />
+</svg>
+</span><span>Time spent writing down call details is time taken away from customers already in the restaurant.</span></li></ul></section><section id="objectives" class="cs" data-reveal><h2><span>05</span>Project Objectives</h2><ul class="ticks ticks-grid"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Provide a conversational voice interface for customers.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Recognize customer enquiries, food orders and reservation requests.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Capture relevant customer information.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Organize requests in a structured spreadsheet.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Notify restaurant management when requests are received.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</span>Connect the different applications into one coordinated workflow.</li></ul></section><section id="approach" class="cs" data-reveal><h2><span>06</span>Proposed Automation Approach</h2><p>The approach splits the work into two layers. A voice layer talks to the customer and works out what they want. A workflow layer takes the details from that conversation, structures them and delivers them to the places management already uses.</p><p>Vapi provides the voice layer. n8n provides the workflow layer and connects to Google Sheets for records and Telegram for notifications. Keeping the layers separate means the conversation can be adjusted without rebuilding the record keeping, and the reverse.</p><figure class="ba"><div class="ba-grid"><div class="ba-col ba-manual"><p class="ba-h"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+  <circle cx="12" cy="7" r="4" />
+</svg>
+</span> Manual process</p><ol><li><span>1</span>Customer calls the restaurant</li><li><span>2</span>A staff member answers</li><li><span>3</span>Staff collect the details</li><li><span>4</span>Staff write down the request</li><li><span>5</span>Staff tell management</li></ol></div><div class="ba-arrow" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg>
+</span></div><div class="ba-col ba-auto"><p class="ba-h"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" />
+</svg>
+</span> Automated workflow</p><ol><li><span>1</span>Customer calls the restaurant</li><li><span>2</span>The Vapi assistant handles the conversation</li><li><span>3</span>n8n processes the details</li><li><span>4</span>A Google Sheets record is added and a Telegram notification is sent</li></ol></div></div><figcaption><span class="tag-illus">Conceptual comparison</span><span>Shows how the steps change. It is not a measured performance comparison.</span></figcaption></figure></section><section id="process" class="cs" data-reveal><h2><span>07</span>Process and Implementation</h2><ol class="stages"><li><span class="stage-n">Stage 1</span><h3>Designing the Voice Interface</h3><p>Vapi was integrated to provide the voice interaction layer.</p><p>The assistant was configured to communicate with customers naturally and understand the different types of requests it was expected to handle. Its conversational instructions established the information it should collect and the details required for different request types.</p></li><li><span class="stage-n">Stage 2</span><h3>Understanding Customer Intent</h3><p>The assistant was configured around common restaurant interactions:</p><p>The purpose of this stage was to understand what the customer wanted before passing the relevant information into the automation workflow.</p><ul class="stage-list"><li>General customer enquiries</li><li>Food orders</li><li>Reservation requests</li></ul></li><li><span class="stage-n">Stage 3</span><h3>Connecting Vapi to n8n</h3><p>Vapi was connected to n8n so that information from customer interactions could enter the backend automation system.</p><p>n8n served as the workflow orchestration layer. It received the relevant information, organized the processing steps and coordinated the integrations with the other applications.</p></li><li><span class="stage-n">Stage 4</span><h3>Structuring Customer Information</h3><p>Google Sheets was integrated to provide a structured destination for customer records, with these fields:</p><p>This created an organized record of incoming customer requests rather than leaving the information scattered across separate conversations.</p><ul class="stage-list"><li>Customer name</li><li>Phone number</li><li>Request type</li><li>Order details</li><li>Amount</li><li>Address</li><li>Reservation details</li><li>Callback information</li><li>Confirmation information where applicable</li></ul></li><li><span class="stage-n">Stage 5</span><h3>Owner Notifications</h3><p>Telegram was integrated to notify the restaurant owner when customer requests were received.</p><p>The automation passed relevant request information into the notification workflow so that management could review incoming requests.</p></li><li><span class="stage-n">Stage 6</span><h3>Workflow Testing</h3><p>The connected system was tested to check communication between each component, to verify that information could move through the system and reach the intended destinations:</p><ul class="stage-list"><li>The Vapi voice assistant</li><li>The n8n automation workflow</li><li>Google Sheets</li><li>Telegram notifications</li></ul></li></ol></section><section id="architecture" class="cs" data-reveal><h2><span>08</span>Workflow Architecture Diagram</h2><p>Where information starts, where the AI works, which platform coordinates the workflow and where the result ends up. These are illustrations of the documented design, not screenshots of the real workflow.</p><div class="dg-list"><figure class="dg"><div class="dg-head"><p class="dg-title">Restaurant concierge architecture</p><span class="tag-illus">Architecture illustration</span></div><div class="dg-canvas"><details class="dg-node k-actor"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Person</span><span class="dg-label">Customer</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Calls the restaurant with an enquiry, a food order or a reservation request.</p></details><span class="dg-edge" aria-hidden="true"><i></i><em>Voice conversation</em></span><details class="dg-node k-ai"><summary><span class="dg-ico"><span class="icon-text " style="--s:20px" aria-hidden="true">Vapi</span></span><span class="dg-txt"><span class="dg-kind">AI processing</span><span class="dg-label">Vapi voice assistant</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Talks to the customer, works out the type of request and captures the details it needs.</p></details><span class="dg-edge" aria-hidden="true"><i></i><em>Captures customer request</em></span><details class="dg-node k-engine"><summary><span class="dg-ico"><span class="icon "><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></span></span><span class="dg-txt"><span class="dg-kind">Automation engine</span><span class="dg-label">n8n workflow orchestration</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">A webhook receives the details from Vapi. JavaScript and Edit Fields steps structure them, then n8n sends them to Google Sheets and Telegram.</p></details><span class="dg-edge" aria-hidden="true"><i></i><em>Processes structured information</em></span><span class="dg-split" style="--c:2" aria-hidden="true"></span><div class="dg-row dg-branches" style="--c:2"><div class="dg-col tone-green"><span class="dg-edge dg-edge-short" aria-hidden="true"><i></i></span><details class="dg-node k-app"><summary><span class="dg-ico"><span class="icon "><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></svg></span></span><span class="dg-txt"><span class="dg-kind">Connected app</span><span class="dg-label">Google Sheets</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Adds a new row for each request, using the same columns every time.</p></details><span class="dg-edge dg-edge-short" aria-hidden="true"><i></i></span><details class="dg-node k-output"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3v18" />
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M3 15h18" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Output</span><span class="dg-label">Customer records</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">An organized record of orders, reservations and enquiries for staff to review.</p></details></div><div class="dg-col tone-blue"><span class="dg-edge dg-edge-short" aria-hidden="true"><i></i></span><details class="dg-node k-app"><summary><span class="dg-ico"><span class="icon "><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span></span><span class="dg-txt"><span class="dg-kind">Connected app</span><span class="dg-label">Telegram</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Sends a message with the request details to the restaurant owner.</p></details><span class="dg-edge dg-edge-short" aria-hidden="true"><i></i></span><details class="dg-node k-output"><summary><span class="dg-ico"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" />
+</svg>
+</span></span><span class="dg-txt"><span class="dg-kind">Output</span><span class="dg-label">Owner notification</span></span><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg>
+</span></summary><p class="dg-role">Management sees each new request without checking a call log.</p></details></div></div></div><figcaption><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 4.1 12 6" />
+  <path d="m5.1 8-2.9-.8" />
+  <path d="m6 12-1.9 2" />
+  <path d="M7.2 2.2 8 5.1" />
+  <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
+</svg>
+</span><span>Select any box to see what it does. Information flows from the customer&#39;s call, through Vapi and n8n, to Google Sheets and Telegram.</span></figcaption></figure></div></section><section id="steps" class="cs" data-reveal><h2><span>09</span>Step-by-Step Workflow</h2><p>Select a step to see what happens at that point in the workflow.</p><ol class="sf"><li><details name="steps-restaurant-concierge" open><summary><span class="sf-n">01</span><span class="sf-t">A customer calls the restaurant</span><span class="sf-x" aria-hidden="true"></span></summary><p>The call is answered by the AI voice assistant instead of waiting for a free member of staff.</p></details></li><li><details name="steps-restaurant-concierge"><summary><span class="sf-n">02</span><span class="sf-t">The Vapi assistant handles the conversation</span><span class="sf-x" aria-hidden="true"></span></summary><p>It speaks with the customer naturally, following instructions that set out what it should ask for each type of request.</p></details></li><li><details name="steps-restaurant-concierge"><summary><span class="sf-n">03</span><span class="sf-t">The assistant identifies the request and captures details</span><span class="sf-x" aria-hidden="true"></span></summary><p>It recognizes whether the caller wants to order, reserve or ask a question, and collects details such as name, phone number, order or reservation information.</p></details></li><li><details name="steps-restaurant-concierge"><summary><span class="sf-n">04</span><span class="sf-t">Vapi sends the information to n8n</span><span class="sf-x" aria-hidden="true"></span></summary><p>The captured details are sent to an n8n webhook, which starts the backend workflow.</p></details></li><li><details name="steps-restaurant-concierge"><summary><span class="sf-n">05</span><span class="sf-t">n8n processes the information</span><span class="sf-x" aria-hidden="true"></span></summary><p>A JavaScript step and Edit Fields organize the details into consistent fields ready for the next steps.</p></details></li><li><details name="steps-restaurant-concierge"><summary><span class="sf-n">06</span><span class="sf-t">Customer details are recorded in Google Sheets</span><span class="sf-x" aria-hidden="true"></span></summary><p>A new row is appended to the customer records sheet with the structured request.</p></details></li><li><details name="steps-restaurant-concierge"><summary><span class="sf-n">07</span><span class="sf-t">Telegram notifies restaurant management</span><span class="sf-x" aria-hidden="true"></span></summary><p>The owner receives a Telegram message with the request details so they can review and act on it.</p></details></li></ol><figure class="ai-ex"><div class="dg-head"><p class="dg-title">What the voice assistant hands to the workflow</p><span class="tag-illus">Illustrative example</span></div><div class="ai-grid"><div class="ai-in"><p class="mono">Customer on the call</p><p class="bubble bubble-in">Hi, I&#39;d like to order two plates of jollof rice with chicken for delivery, please.</p></div><div class="ai-mid" aria-hidden="true"><span class="ai-chip"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span> AI</span></div><div class="ai-out"><p class="mono">Structured request passed to n8n</p><pre class="json"><code>{
+  <span class="jk">"request_type"</span>: <span class="jv">"food order"</span>,
+  <span class="jk">"order_details"</span>: <span class="jv">"2 x jollof rice with chicken"</span>,
+  <span class="jk">"customer_name"</span>: <span class="jv">"[collected on the call]"</span>,
+  <span class="jk">"phone_number"</span>: <span class="jv">"[collected on the call]"</span>,
+  <span class="jk">"address"</span>: <span class="jv">"[collected on the call]"</span>,
+  <span class="jk">"callback"</span>: <span class="jv">"[if requested]"</span>
+}</code></pre></div></div><figcaption>An illustrative example of how a spoken request becomes a structured record. The order shown is a sample, not a real customer.</figcaption></figure></section><section id="roles" class="cs" data-reveal><h2><span>10</span>Role of Each Technology</h2><p>How each component contributes, and what information it exchanges with the rest of the system.</p><ol class="roles"><li class="role"><div class="role-head"><span class="role-ico"><span class="icon-text " style="--s:20px" aria-hidden="true">Vapi</span></span><h3>Vapi</h3></div><p>Provides the conversational voice interface and handles customer interactions.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>The customer&#39;s phone call</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>The captured request details, to the n8n webhook</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon " style="--brand:#FF91AC"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.8 16.8c.45 0 .6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4H9c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6s.6-.15.6-.6V15c0-1.8.6-2.4 2.4-2.4h1.2c.45 0 .6-.15.6-.6s-.15-.6-.6-.6h-1.2c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H15c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H7.8c-1.8 0-2.4-.6-2.4-2.4V7.8c0-.45-.15-.6-.6-.6s-.6.15-.6.6V9c0 1.8-.6 2.4-2.4 2.4H.6c-.45 0-.6.15-.6.6s.15.6.6.6h1.2c1.8 0 2.4.6 2.4 2.4v1.2c0 .45.15.6.6.6"/></svg></span></span><h3>n8n</h3></div><p>Coordinates the automation workflow and application integrations.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>Request details from Vapi</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>A structured row to Google Sheets and a message to Telegram</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon " style="--brand:#34A853"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></svg></span></span><h3>Google Sheets</h3></div><p>Stores structured customer request information.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>Structured request fields from n8n</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>An organized record that staff can review</dd></div></dl></li><li class="role"><div class="role-head"><span class="role-ico"><span class="icon " style="--brand:#26A5E4"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span></span><h3>Telegram</h3></div><p>Provides notifications to restaurant management.</p><dl class="role-io"><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 17V3" />
+  <path d="m6 11 6 6 6-6" />
+  <path d="M19 21H5" />
+</svg>
+</span> Receives</dt><dd>Request details from n8n</dd></div><div><dt><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="13"
+  height="13"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 9-6-6-6 6" />
+  <path d="M12 3v14" />
+  <path d="M5 21h14" />
+</svg>
+</span> Passes on</dt><dd>A notification to the restaurant owner</dd></div></dl></li></ol></section><section id="solution" class="cs" data-reveal><h2><span>11</span>Solution and Expected Operational Value</h2><div class="solution"><p>Developed an AI-powered restaurant concierge that handles customer conversations, captures orders and reservation requests, organizes customer information and notifies restaurant management through Telegram.</p><p>The solution demonstrates how voice AI can be connected to backend workflow automation to create a coordinated customer interaction process.</p></div><h3 class="cs-sub">Expected operational value</h3><ul class="ticks"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>Each captured request lands in one organized sheet instead of scattered notes.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>Management hears about new requests without having to check a call log.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>Staff can focus on customers in the restaurant while routine call details are captured.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 7h6v6" />
+  <path d="m22 7-8.5 8.5-5-5L2 17" />
+</svg>
+</span>The same fields every time make orders and reservations easier to review and follow up.</li></ul></section><section id="evidence" class="cs" data-reveal><h2><span>12</span>Screenshots and Demonstrations</h2><p>Real screenshots from Daniel's n8n workspace and test conversations. Select one to view it full size.</p><div class="gallery gallery-case"><figure class="shot"><button type="button" class="shot-btn" data-full="restaurant-n8n-workflow.webp" data-caption="The n8n workflow behind the concierge. A webhook receives the call details from Vapi, a JavaScript step and Edit Fields structure them, a row is appended to Google Sheets and the owner gets a Telegram message." aria-label="View full size: n8n workflow with Webhook, Code in JavaScript, Edit Fields, Append row in sheet and Send a text message nodes"><img src="restaurant-n8n-workflow.webp" alt="n8n workflow with Webhook, Code in JavaScript, Edit Fields, Append row in sheet and Send a text message nodes" loading="lazy" decoding="async" width="1600" height="877"><span class="shot-zoom" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15 15 6 6" />
+  <path d="m15 9 6-6" />
+  <path d="M21 16v5h-5" />
+  <path d="M21 8V3h-5" />
+  <path d="M3 16v5h5" />
+  <path d="m3 21 6-6" />
+  <path d="M3 8V3h5" />
+  <path d="M9 9 3 3" />
+</svg>
+</span></span><span class="tag-real">Real screenshot</span></button><figcaption>The n8n workflow behind the concierge. A webhook receives the call details from Vapi, a JavaScript step and Edit Fields structure them, a row is appended to Google Sheets and the owner gets a Telegram message.</figcaption></figure></div><div class="ph-grid"><div class="ph-tile"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>
+</span><strong>Vapi assistant configuration</strong><span>Screenshot to be added</span></div><div class="ph-tile"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>
+</span><strong>Google Sheets customer records</strong><span>Screenshot to be added</span></div><div class="ph-tile"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+</svg>
+</span><strong>Telegram owner notifications</strong><span>Screenshot to be added</span></div></div><p class="ev-video-note"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="15"
+  height="15"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</svg>
+</span>The full demonstration video is at the <a href="#walkthrough">top of this page</a>.</p></section><section id="challenges" class="cs" data-reveal><h2><span>13</span>Technical Challenges and Limitations</h2><ul class="dashes"><li>Spoken requests vary from caller to caller, so the details from Vapi have to be structured consistently before they reach the sheet. The workflow uses a JavaScript step and Edit Fields for this.</li><li>Requests are recorded and passed to the owner. The workflow does not check table availability or confirm orders automatically, so staff still confirm them.</li><li>Payment is not part of this workflow. The system does not verify or take payments.</li><li>Google Sheets suits a modest volume of requests. A busier restaurant may need a dedicated database or point-of-sale integration.</li></ul></section><section id="status" class="cs" data-reveal><h2><span>14</span>Current Project Status</h2><div class="status-box"><span class="status status-built"><i aria-hidden="true"></i><span class="sr">Status: </span>Built automation</span><p>Built automation. The voice assistant, n8n workflow, spreadsheet records and Telegram notifications were connected and tested together.</p></div></section><section id="improvements" class="cs" data-reveal><h2><span>15</span>Potential Improvements</h2><ul class="ideas"><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Check reservation availability in real time before confirming a booking.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Send customers an automatic confirmation by SMS or WhatsApp.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Connect orders to a point-of-sale or kitchen display system.</li><li><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span>Add a daily summary of calls, orders and reservations for the owner.</li></ul></section><div class="case-end"><a class="next" href="projects-ecommerce-shopping-assistant.html"><span class="mono">Next case study</span><strong>AI E-commerce Shopping Assistant</strong><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</svg>
+</span></a><div class="case-cta"><p>Have a similar process to automate?</p><a class="btn btn-primary" href="contact.html">Let's Work Together <span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></a></div></div></div></div></article></main><footer class="footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><p class="footer-name">Daniel Abodike</p><p class="eyebrow">AI Automation Engineer</p><p class="footer-desc">AI Automation Engineer designing AI-powered workflows, intelligent agents and integrations that turn manual business processes into automated systems.</p></div><nav aria-label="Footer"><ul class="footer-nav"><li><a href="index.html#top">Home</a></li><li><a href="index.html#expertise">Expertise</a></li><li><a href="projects.html">Projects</a></li><li><a href="index.html#services">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav><div class="footer-social"><ul class="social social-labels"><li><a href="https://linkedin.com/in/daniel-abodike" target="_blank" rel="noopener"><span class="icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"></path></svg></span><span>LinkedIn</span></a></li><li><a href="https://github.com/Bukbo" target="_blank" rel="noopener"><span class="icon "><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span><span>GitHub</span></a></li><li><a href="mailto:dondriven@gmail.com"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+</svg>
+</span><span>dondriven@gmail.com</span></a></li></ul></div></div><p class="footer-closing">Building smarter systems through intelligent automation.</p><div class="footer-base"><p>© 2026 Daniel Abodike. All rights reserved.</p><a href="#top" data-top>Back to top ↑</a></div></div></footer><div class="chat" data-chat><section class="chat-panel" id="chat-panel" role="dialog" aria-labelledby="chat-h" data-chat-panel hidden><header class="chat-head"><span class="chat-mark" aria-hidden="true"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span></span><div><h2 id="chat-h">Ask about Daniel</h2><p>Answers from this website</p></div><button type="button" class="chat-reset" data-chat-reset>Start again</button><button type="button" class="chat-x" aria-label="Close chat" data-chat-close><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="18"
+  height="18"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span></button></header><div class="chat-log" role="log" aria-label="Conversation" tabindex="0" data-chat-log></div><div class="chat-quick" role="group" aria-label="Suggested questions" data-chat-quick></div><form data-chat-form><label class="sr" for="chat-q">Ask about Daniel's projects, services or tools</label><input id="chat-q" type="text" maxlength="200" placeholder="Ask about projects, services, tools…" autocomplete="off"><button type="submit" aria-label="Send"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="17"
+  height="17"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />
+  <path d="M20.7 3.3 9.34 14.66" />
+</svg>
+</span></button></form><p class="chat-note">An automated guide to this site. Nothing you type is sent anywhere.</p></section><button type="button" class="chat-open" aria-expanded="false" aria-controls="chat-panel" data-chat-open><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</svg>
+</span><span>Ask about my work</span></button><script type="application/json" data-chat-facts>{"name":"Daniel Abodike","title":"AI Automation Engineer","email":"dondriven@gmail.com","linkedin":"https://linkedin.com/in/daniel-abodike","github":"https://github.com/Bukbo","about":"I am Daniel Abodike, an AI Automation Engineer focused on designing and implementing intelligent systems that solve real-world business problems. My work revolves around building AI-powered workflows, developing conversational assistants, integrating applications and automating repetitive business processes.","method":["Discover","Design","Build","Optimize"],"services":[{"title":"Workflow and Process Automation","text":"Intelligent workflows that take over data entry, follow-ups, notifications and other repetitive operational tasks."},{"title":"AI Agents and Voice Assistants","text":"AI-powered chat and voice assistants that understand requests, process information and work with connected business applications."},{"title":"Customer Support Automation","text":"Automated customer interaction systems that handle enquiries, bookings and orders, and route each request to the right place."},{"title":"API and Application Integration","text":"Connecting business applications, APIs, databases and communication platforms into one coordinated system."}],"tools":[{"title":"Main tools","items":["n8n","Make.com","Zapier","Vapi","Telegram","Google Sheets","Gmail","JSON","Webhooks","REST APIs"]},{"title":"Workflow and Process Automation","items":["n8n","Make.com","Zapier","Workflow orchestration","Conditional logic","Automated notifications"]},{"title":"AI Agents and Voice Assistants","items":["AI agents","Vapi voice AI","LLM integrations","Conversational AI"]},{"title":"Customer Support Automation","items":["Telegram bots","Email classification and routing","Appointment booking","E-commerce assistants"]},{"title":"API and Application Integration","items":["REST APIs","Webhooks","JSON","Google Sheets","Email and database integrations"]}],"projects":[{"slug":"restaurant-concierge","title":"AI-Powered Restaurant Concierge","status":"Built automation","summary":"An AI-powered voice assistant that handles restaurant calls, captures food orders and reservation requests, records them in Google Sheets and alerts the owner on Telegram.","note":"Built automation. The voice assistant, n8n workflow, spreadsheet records and Telegram notifications were connected and tested together.","tech":["Vapi","n8n","Google Sheets","Telegram","AI Voice Agents","API Integrations"]},{"slug":"ecommerce-shopping-assistant","title":"AI E-commerce Shopping Assistant","status":"Prototype · workflow development","summary":"A Telegram shopping assistant that understands what a customer wants, from category and colour to size and budget, and finds matching products in a Google Sheets catalogue.","note":"Prototype in workflow development. The product-matching flow has been tested with different customer requests in Telegram, including a request for black sneakers in size 42 with a budget of 50,000, which returned matching catalogue entries.","tech":["n8n","Telegram Bot API","Google Sheets","AI Agents","JSON","Conditional Workflow Logic"]},{"slug":"hospital-appointment-assistant","title":"Hospital Appointment Assistant","status":"In development","summary":"An AI appointment assistant that talks patients through a booking request, collects their details and passes them to a dedicated appointment-processing workflow.","note":"In development. The conversation and the n8n agent have been tested in Telegram, as the screenshots and video show. This is not a live hospital deployment. The website chat integration is planned and not built, and there is no production patient database or confirmed booking system.","tech":["n8n","AI Agents","Conversational Interfaces","Workflow Tools","Structured Data Management"]},{"slug":"email-classification-routing","title":"AI Email Classification and Department Routing","status":"Automation project · deployment details to be documented","summary":"An AI workflow that reads incoming emails, identifies whether each one is an application, a complaint or an enquiry, and routes it to the right department.","note":"Automation project. Deployment details, including which email provider it connects to, are still to be documented.","tech":["n8n","AI Agents","Email Integrations","Conditional Workflow Automation"]}]}</script></div><dialog class="lightbox" data-lightbox aria-label="Screenshot"><form method="dialog"><button class="lightbox-x" aria-label="Close"><span class="icon ">
+<svg aria-hidden="true"
+  
+  xmlns="http://www.w3.org/2000/svg"
+  width="22"
+  height="22"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</svg>
+</span></button></form><figure><img alt="" data-lightbox-img><figcaption data-lightbox-cap></figcaption></figure></dialog></body></html>
