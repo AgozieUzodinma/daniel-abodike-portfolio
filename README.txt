@@ -6,4 +6,4 @@ see its README.md for deployment and editing steps.
 
 Pages: index (home), projects (overview), about, contact, projects-restaurant-concierge, projects-ecommerce-shopping-assistant,
        projects-hospital-appointment-assistant, projects-email-classification-routing, 404
-Contact form: sends through FormSubmit to dondriven@gmail.com. The first message triggers a one-time activation email.
+Contact form: sends through FormSubmit to abodikedaniel@gmail.com. The first message triggers a one-time activation email.
